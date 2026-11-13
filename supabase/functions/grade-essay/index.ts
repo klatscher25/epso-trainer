@@ -1,5 +1,5 @@
 // Supabase Edge Function: grade-essay (Deno). Bewertet einen EPSO-Aufsatz nach den fünf Ankern.
-// Secrets: ANTHROPIC_API_KEY (Pflicht), GRADER_MODEL (optional), ALLOWED_EMAILS (optional, kommagetrennt).
+// Secrets: ANTHROPIC_API_KEY (Pflicht), GRADER_MODEL (optional), ALLOWED_EMAILS (Pflicht, kommagetrennt; fehlt es, wird jede Anfrage abgelehnt).
 // SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY stellt Supabase automatisch bereit.
 import { createClient } from 'jsr:@supabase/supabase-js@2';
 
@@ -66,7 +66,9 @@ Deno.serve(async (req) => {
     const { data: u, error: ue } = await anon.auth.getUser(jwt);
     if (ue || !u?.user) return json(req, { error: 'Ungültige Anmeldung' }, 401);
     const allow = (Deno.env.get('ALLOWED_EMAILS') ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
-    if (allow.length && !allow.includes((u.user.email ?? '').toLowerCase())) return json(req, { error: 'Nicht freigeschaltet' }, 403);
+    // Fail-closed: ohne gesetzte Allowlist wird abgelehnt, nicht erlaubt.
+    if (!allow.length) return json(req, { error: 'Server nicht konfiguriert' }, 503);
+    if (!allow.includes((u.user.email ?? '').toLowerCase())) return json(req, { error: 'Nicht freigeschaltet' }, 403);
 
     let body: any;
     try { body = await req.json(); } catch { return json(req, { error: 'Ungültiges JSON' }, 400); }
