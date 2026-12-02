@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "titel": "eu-LISA Written Test – IT Officer, Project Management profile (AD5)",
+    "referenz": "eu-LISA/26/TA/AD5/14.1 & 14.2",
+    "testtermin": "2026-12-22T09:00:00+01:00",
+    "dauer_min": 60,
+    "plattform": "TestReach (remote proctored)",
+    "sprache": "en",
+    "hinweis_echtheit": "Die echten Testfragen sind vertraulich und nicht öffentlich. Diese Bank ist eine Simulation, abgeleitet aus den Auswahlkriterien der Stellenausschreibung, dem bekannten eu-LISA-Testformat (1-3 schriftliche Aufgaben, freie Antworten oder MC) und öffentlichen eu-LISA-Fakten (Stand 12/2026).",
+    "regeln": [
+      "Keine Namen von Firmen, Unis, Orten, Arbeitgebern in den Antworten (Anonymisierung)",
+      "Keine Hilfsmittel, nur Bildschirm-Notizblock",
+      "60 Minuten ohne Pause"
+    ],
+    "auswahlkriterien": {
+      "K1": "Erfahrung und Fähigkeit, die Aufgaben aus 'About the job' zu erfüllen",
+      "K2": "IT-Projektmanagement, Methoden und Agile",
+      "K3": "Komplexe Projektverträge: Budget, Vertragsleistung, Finanzaufsicht",
+      "K4": "Zeitpläne, Scope und Ressourcen über ein komplexes Portfolio synchronisieren",
+      "K5": "Moderne ICT-Architekturen, Systeme, Infrastruktur",
+      "K6": "eu-LISA-Werte: get the job done, take ownership, role models, act together as one",
+      "K7": "Kommunikation und Stakeholder-Beziehungen",
+      "K8": "Kritisches Denken, Problemlösung, Entscheidungen",
+      "K9": "Englisch C1"
+    }
+  },
+  "fallstudien": [
+    {
+      "id": "CASE-01",
+      "zeit_min": 30,
+      "kriterien": [
+        "K1",
+        "K2",
+        "K3",
+        "K7",
+        "K8"
+      ],
+      "titel": "Delayed delivery of a large-scale JHA system release",
+      "prompt": "You are the Project Manager for a new release of a large-scale border management system operated by the Agency. Go-live is fixed by an Implementing Act in 5 months. The external contractor (framework contract, specific contracts on a 'quoted times and means' basis) has missed two milestones; the last test campaign showed 140 open defects, 12 of them blocking. Member States report that the interface specifications changed twice without notice. The Project Steering Committee meets in 2 weeks and the Head of Unit asks you for a note. Write the note (max. 600 words): (1) your analysis of the situation, (2) the main risks, (3) the corrective actions you propose, incl. contractual measures, (4) what you will report to the Steering Committee and to Member States.",
+      "erwartete_punkte": [
+        "Faktenbasis zuerst: Status vs. Baseline (Meilensteine, Defects nach Schwere, Trend, Burn-down, EV/SPI/CPI)",
+        "Ursachenanalyse: Contractor-Kapazität/Qualität, Requirements-/Spec-Änderungen ohne Change Control, Testumgebung",
+        "Rechtlich fixes Go-Live: Scope priorisieren (MoSCoW: legal must-haves vs. nice-to-have), Fallback/Contingency",
+        "Risiken mit Wahrscheinlichkeit/Impact, Owner und Response (mitigate/transfer/accept), Eskalationsschwelle",
+        "Vertraglich: formelle Abmahnung/Notice nach Vertrag, Recovery-Plan des Contractors mit Datum, SLA/KPI-Prüfung, Liquidated damages, Abnahme nur bei Qualitätskriterien, ggf. Zahlung zurückhalten; Dokumentation für sound financial management",
+        "Change Control einführen: Interface-Spec einfrieren, Change Advisory/Board, Versionierung, Kommunikation an MS",
+        "Qualität: Defect-Triage täglich, Exit-Kriterien für Tests, zusätzliche Testzyklen, Regression",
+        "Governance: transparente Meldung (RAG-Status) an PSC mit Entscheidungsvorlage und Optionen (A/B/C mit Kosten/Risiko), Info an Member States über Advisory Group",
+        "Klare Empfehlung + nächste Schritte mit Datum, Ownership"
+      ],
+      "bewertung": {
+        "Struktur & Klarheit": 20,
+        "Analyse & Problemlösung": 25,
+        "PM-/Vertragskompetenz": 30,
+        "Stakeholder & Governance": 15,
+        "Sprache": 10
+      },
+      "fallen": [
+        "Nur beschreiben ohne Empfehlung",
+        "Go-Live-Verschiebung vorschlagen, obwohl rechtlich fix, ohne Alternativen",
+        "Eigene Firmennamen nennen"
+      ]
+    },
+    {
+      "id": "CASE-02",
+      "zeit_min": 30,
+      "kriterien": [
+        "K3",
+        "K1",
+        "K8"
+      ],
+      "titel": "Preparing a tender for testing and quality-assurance services",
+      "prompt": "The Agency needs external testing and quality-assurance services for several systems over the next 4 years. You are asked to contribute to the call for tenders. Describe: (1) the procurement approach you recommend (procedure, contract type, lots), (2) the key elements of the technical specifications, (3) selection and award criteria, (4) how you will monitor contractor performance once the contract is signed.",
+      "erwartete_punkte": [
+        "Bedarfsanalyse, Marktanalyse, Budgetschätzung, Zeitplan der Ausschreibung",
+        "Verfahren nach EU Financial Regulation: offenes oder nichtoffenes Verfahren; Rahmenvertrag (max. 4 Jahre), ggf. Lose (z. B. Funktionstests / Performance & Security Tests), Mehrfachrahmenvertrag mit Kaskade oder Mini-Wettbewerb",
+        "Ausschluss-, Eignungs- (wirtschaftlich/finanziell, technisch/beruflich) und Zuschlagskriterien klar trennen",
+        "Zuschlag: wirtschaftlich günstigstes Angebot, Bestes Preis-Leistungs-Verhältnis (z. B. 60/40 Qualität/Preis), Qualitätskriterien messbar",
+        "Spec: Scope, Services, Deliverables, Profile/Seniorität, Testmethodik, Tools, Security (EU-Classified, Security Clearance), Datenschutz (Reg. 2018/1725), SLAs/KPIs, Reporting, Exit/Reversibilität, Wissenstransfer",
+        "Gleichbehandlung, Transparenz, Wettbewerb, kein Splitting, Interessenkonflikt-Erklärungen des Evaluierungskomitees",
+        "Monitoring: KPIs (Defect Leakage, termingerechte Lieferung, Testabdeckung), monatliche Reviews, Abnahme von Deliverables, Penalties/Liquidated damages, Zahlung gegen Abnahme, Lessons learned"
+      ],
+      "bewertung": {
+        "Vergabewissen": 35,
+        "Spezifikation & KPIs": 25,
+        "Vertragsmanagement": 25,
+        "Struktur & Sprache": 15
+      },
+      "fallen": [
+        "Eignungs- und Zuschlagskriterien vermischen",
+        "Erfahrung des Bieters als Zuschlagskriterium (gehört zur Eignung)"
+      ]
+    },
+    {
+      "id": "CASE-03",
+      "zeit_min": 25,
+      "kriterien": [
+        "K4",
+        "K5",
+        "K8",
+        "K7"
+      ],
+      "titel": "Portfolio conflict: shared resources and fixed legal deadlines",
+      "prompt": "Three projects in your portfolio need the same architecture team and the same pre-production environment in Q2: (A) an evolution of a system with a deadline set by Regulation, (B) a migration of a component to a new hosting platform to remove end-of-life infrastructure, (C) a new reporting and statistics feature requested by the Commission. Each Project Manager says their project is top priority. How do you synchronise timelines, scope and resources? Explain your decision process and how you communicate it.",
+      "erwartete_punkte": [
+        "Transparenz: integrierter Portfolio-Plan, Abhängigkeiten, Ressourcen-Heatmap, kritischer Pfad",
+        "Priorisierungskriterien: rechtliche Pflicht, Sicherheits-/Betriebsrisiko (End-of-Life), Business Value, Kosten der Verzögerung",
+        "A zuerst (rechtlich), B risikobasiert parallel (Security/EoL), C umplanen oder Scope teilen (MVP)",
+        "Optionen: Umgebungsslots, zusätzliche Umgebung (Infrastructure as Code / Cloud), externer Support via Rahmenvertrag, Phasenversatz",
+        "Entscheidung nicht allein: Vorlage an Programmmanager/Governance-Body, dokumentieren",
+        "Kommunikation: gemeinsamer Workshop mit PMs, klare Begründung, Auswirkungen an Commission/Stakeholder melden",
+        "Monitoring: wöchentliche Portfolio-Sync, Frühwarnindikatoren"
+      ],
+      "bewertung": {
+        "Priorisierungslogik": 30,
+        "Portfolio-Methodik": 25,
+        "Architektur/Infra-Verständnis": 15,
+        "Kommunikation": 20,
+        "Sprache": 10
+      },
+      "fallen": [
+        "Nur nach Lautstärke der PMs entscheiden",
+        "Keine Eskalation/Governance"
+      ]
+    },
+    {
+      "id": "CASE-04",
+      "zeit_min": 25,
+      "kriterien": [
+        "K2",
+        "K1",
+        "K7"
+      ],
+      "titel": "Agile delivery within a regulated, fixed-scope environment",
+      "prompt": "The Agency wants to deliver a new system increment in an agile way, but scope is largely defined by legislation, the contractor works under a framework contract, and Governance Bodies expect predictable milestone reporting. Propose a delivery and governance approach and explain how you ensure both agility and accountability.",
+      "erwartete_punkte": [
+        "Hybrid: fester Rahmen (Meilensteine, Budget, rechtlicher Scope) + iterative Lieferung (Sprints/PIs)",
+        "PM2 + PM2 Agile oder SAFe-Elemente: Backlog aus rechtlichen Anforderungen, Definition of Done inkl. Security/Datenschutz",
+        "Vertrag: Specific Contracts pro Release/PI, Abnahme pro Inkrement, Velocity/Kapazität statt Festpreis für unklare Teile",
+        "Rollen: Product Owner auf Agency-Seite, Business Manager mit Member States, Solution Provider",
+        "Reporting: Roadmap + Burn-up, Meilenstein-Mapping für Management Board, KPIs",
+        "Risiken: Integration mit Member States (gemeinsame Testkampagnen), Architektur-Runway, Nichtfunktionale Anforderungen"
+      ],
+      "bewertung": {
+        "Methodenwissen": 30,
+        "Governance/Accountability": 25,
+        "Vertragsbezug": 20,
+        "Stakeholder": 15,
+        "Sprache": 10
+      },
+      "fallen": [
+        "Agile als 'kein Plan' darstellen",
+        "Rechtliche Fristen ignorieren"
+      ]
+    }
+  ],
+  "kurzfragen": [
+    {
+      "id": "SQ-01",
+      "kriterien": [
+        "K2"
+      ],
+      "frage": "How would you set up the governance of a new IT project in an EU agency? Name the bodies, roles and key documents.",
+      "kernpunkte": [
+        "Steering Committee / governance body",
+        "Project Owner, Business Manager, Solution Provider, Project Manager",
+        "Business Case, Project Charter, Project Handbook, Work Plan",
+        "Eskalationswege, Reporting-Rhythmus, Entscheidungslog"
+      ]
+    },
+    {
+      "id": "SQ-02",
+      "kriterien": [
+        "K2",
+        "K8"
+      ],
+      "frage": "Describe your risk management process from identification to closure.",
+      "kernpunkte": [
+        "Identifizieren, bewerten (P x I), Owner, Response (avoid/transfer/mitigate/accept)",
+        "Risikoregister, regelmäßige Reviews",
+        "Trigger, Eskalation, Issue-Management wenn eingetreten",
+        "Lessons learned"
+      ]
+    },
+    {
+      "id": "SQ-03",
+      "kriterien": [
+        "K3"
+      ],
+      "frage": "How do you monitor the performance of an external contractor and what do you do if quality is below expectations?",
+      "kernpunkte": [
+        "KPIs/SLAs aus Vertrag, Reports, Reviews",
+        "Abnahme nur gegen Qualitätskriterien",
+        "Formelle Notice, Recovery-Plan",
+        "Liquidated damages / Zahlungsrückbehalt, Dokumentation"
+      ]
+    },
+    {
+      "id": "SQ-04",
+      "kriterien": [
+        "K7"
+      ],
+      "frage": "Member States and the Commission disagree about a change request close to go-live. How do you handle it?",
+      "kernpunkte": [
+        "Impact-Analyse (Zeit, Kosten, Risiko, Recht)",
+        "Optionen vorlegen",
+        "Entscheidung über Governance-Gremium / Advisory Group",
+        "Transparente Kommunikation, Dokumentation"
+      ]
+    },
+    {
+      "id": "SQ-05",
+      "kriterien": [
+        "K5"
+      ],
+      "frage": "What architectural principles matter for large-scale, high-availability biometric systems?",
+      "kernpunkte": [
+        "Hochverfügbarkeit, Active-Active/Backup-Site",
+        "Skalierbarkeit, Performance, Security by design, Datenschutz by design",
+        "Interoperabilität, Standards, Modularität/Microservices, APIs",
+        "Monitoring, Disaster Recovery (RTO/RPO)"
+      ]
+    },
+    {
+      "id": "SQ-06",
+      "kriterien": [
+        "K6"
+      ],
+      "frage": "Give an example of how you took ownership of a problem outside your direct responsibility.",
+      "kernpunkte": [
+        "STAR-Struktur",
+        "Konkretes Ergebnis mit Zahl",
+        "Anonymisiert",
+        "Bezug zu eu-LISA-Wert"
+      ]
+    },
+    {
+      "id": "SQ-07",
+      "kriterien": [
+        "K1"
+      ],
+      "frage": "How do you prepare a progress report for a governance body (e.g., Management Board)?",
+      "kernpunkte": [
+        "Executive Summary, RAG-Status",
+        "Plan vs. Ist (Zeit, Budget, Scope, Qualität)",
+        "Top-Risiken und Entscheidungsbedarf",
+        "Kurz, faktenbasiert, ohne Fachjargon"
+      ]
+    }
+  ]
+}

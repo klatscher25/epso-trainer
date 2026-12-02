@@ -64,6 +64,7 @@ for (const s of sizes) {
 
 test('Umschalter gilt nur für die aktuelle Frage', async ({ page }) => {
   await page.goto('./');
+  await page.getByTestId('pkg-ast3-daten').click(); // Standardpaket ist eu-LISA
   await page.getByTestId('tile-practice').click();
   await page.getByTestId('type-verbal').click();
   await page.getByTestId('count-5').click();

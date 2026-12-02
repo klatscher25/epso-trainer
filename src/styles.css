@@ -232,3 +232,16 @@ select { display: block; width: 100%; min-height: 48px; font-size: 16px; margin-
 h2.first { margin-top: .4rem; }
 .pwform { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 4px; }
 .linkflow { margin-top: 10px; } .linkflow summary { min-height: 40px; display: flex; align-items: center; color: var(--accent); font-size: .875rem; font-weight: 600; cursor: pointer; }
+
+/* eu-LISA Probeprüfung */
+.page.wide { max-width: 1000px; }
+.eul-bar { flex-wrap: wrap; }
+.eul-warn { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin: 8px 0; padding: 10px 12px; border-radius: 10px; border: 2px solid var(--bad); color: var(--bad); font-weight: 700; }
+.eul-tabs { margin: 8px 0; }
+.eul-notes-ta { min-height: 28dvh; resize: vertical; }
+.eul-prompt { max-height: 38dvh; overflow: auto; }
+.eul-cmp { display: grid; gap: 8px; } .eul-cmp .card { margin: 0; }
+@media (min-width: 700px) { .eul-cmp { grid-template-columns: 1fr 1fr; align-items: start; } }
+.chip.anon { background: var(--card); color: var(--bad); border: 1px solid var(--bad); }
+.eul-steps li { display: flex; gap: 10px; } .eul-steps b { flex: none; min-width: 5.5em; }
+.nowrap { white-space: nowrap; }

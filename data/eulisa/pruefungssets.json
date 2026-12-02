@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "titel": "eu-LISA Written Test - IT Officer, Project Management profile (AD5): 6 mock exams",
+    "referenz": "eu-LISA/26/TA/AD5/14.1 & 14.2",
+    "testtermin": "2026-12-22T09:00:00+01:00",
+    "dauer_min": 60,
+    "plattform": "TestReach (remote proctored)",
+    "sprache": "en",
+    "basis": "Dies ist eine Simulation, keine Originalprüfung: Grundlage sind der offizielle Satz zum Zweck des Tests, ein einziger Kandidatenbericht (Glassdoor) mit einem Remote-Schreibtest aus zwei Aufgaben und das bekannte Muster anderer EU-Agenturen auf TestReach (ein Szenario mit mehreren offenen Fragen und Wortlimits); Multiple Choice ist nicht bestätigt, Aufbau und Wortlimits sind daher Annahmen.",
+    "empfohlene_nutzung": "Pro Set genau 60 Minuten mit Timer, nur am Rechner im Browser-Textfeld tippen (kein Papier, keine Notizen, keine KI, kein Spellcheck, Bildschirm-Notizblock für die Gliederung). Nach Ablauf erst die eigene Antwort lesen, dann mit der musterantwort vergleichen und anhand von erwartete_punkte und bewertung (Gewichte = 100 Punkte) selbst bewerten; Ziel mindestens 85 %. Fehler aus 'fallen' mit Datum notieren. Wortzahl und Anonymisierung (keine Firmen, Unis, Orte, Arbeitgeber, auch nicht in Beispielen) separat prüfen. Die Musterantworten nicht auswendig lernen, sondern Struktur und Bausteine; bei der STAR-Aufgabe immer das eigene, wahre Beispiel verwenden.",
+    "regeln": [
+      "Keine Namen von Firmen, Unis, Orten, Arbeitgebern in den Antworten (Anonymisierung)",
+      "Keine Hilfsmittel, nur Bildschirm-Notizblock",
+      "60 Minuten ohne Pause",
+      "Antworten auf Englisch (C1)"
+    ],
+    "auswahlkriterien": {
+      "K1": "Erfahrung und Fähigkeit, die Aufgaben aus 'About the job' zu erfüllen",
+      "K2": "IT-Projektmanagement, Methoden und Agile",
+      "K3": "Komplexe Projektverträge: Budget, Vertragsleistung, Finanzaufsicht",
+      "K4": "Zeitpläne, Scope und Ressourcen über ein komplexes Portfolio synchronisieren",
+      "K5": "Moderne ICT-Architekturen, Systeme, Infrastruktur",
+      "K6": "eu-LISA-Werte: get the job done, take ownership, role models, act together as one",
+      "K7": "Kommunikation und Stakeholder-Beziehungen",
+      "K8": "Kritisches Denken, Problemlösung, Entscheidungen",
+      "K9": "Englisch C1 (in jeder Aufgabe implizit bewertet)"
+    },
+    "hinweis_alte_bank": "Ergänzt /Users/leonardprobst/Downloads/eulisa_pm_fragenbank.json; keine Dopplung der dortigen CASE-01 bis CASE-04 und SQ-01 bis SQ-07.",
+    "abdeckung_kriterien": {
+      "K1": [
+        "SET-01",
+        "SET-02",
+        "SET-03",
+        "SET-04",
+        "SET-05"
+      ],
+      "K2": [
+        "SET-01",
+        "SET-02",
+        "SET-03",
+        "SET-04"
+      ],
+      "K3": [
+        "SET-01",
+        "SET-02",
+        "SET-05"
+      ],
+      "K4": [
+        "SET-02",
+        "SET-03",
+        "SET-06"
+      ],
+      "K5": [
+        "SET-03",
+        "SET-04",
+        "SET-05"
+      ],
+      "K6": [
+        "SET-05",
+        "SET-06"
+      ],
+      "K7": [
+        "SET-01",
+        "SET-03",
+        "SET-04",
+        "SET-05",
+        "SET-06"
+      ],
+      "K8": [
+        "SET-01",
+        "SET-02",
+        "SET-03",
+        "SET-04",
+        "SET-05",
+        "SET-06"
+      ]
+    }
+  },
+  "pruefungssets": [
+    {
+      "id": "SET-01",
+      "titel": "Contractor non-compliance with the Quality Plan + report to the Management Board",
+      "format": "2 Aufgaben (Fall ca. 35 min + Zweitaufgabe ca. 25 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K1",
+        "K2",
+        "K3",
+        "K7",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "Fortschritt überwachen und berichten, Probleme lösen, Korrekturmaßnahmen",
+        "Risiken, Issues und Compliance managen",
+        "Pläne, Reporting, Budgets und Qualitätsstandards",
+        "Qualitätsverfahren definieren/überwachen und Vertragskonformität der Auftragnehmer sicherstellen",
+        "Kommunikation mit Governance Bodies"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-01-A1",
+          "titel": "Quality Plan breached by the contractor",
+          "zeit_min": 35,
+          "wortlimit": 550,
+          "kriterien": [
+            "K1",
+            "K2",
+            "K3",
+            "K7",
+            "K8"
+          ],
+          "prompt": "You are the Project Manager of a central-system component delivered by an external contractor under a specific contract (EUR 4.2 million, 14 months, based on a framework contract). The project is in month 6. Annex 4 of the contract, the Quality Plan, requires for every delivery: (a) unit-test coverage of at least 80%; (b) peer review of every code merge; (c) zero open critical findings in independent static analysis; (d) a requirements-traceability matrix covering 100% of the requirements in scope; (e) a delivery note signed by the contractor's quality manager.\n\nOver the last three deliveries, measured coverage was 52%, 58% and 61%; about 30% of merges have no recorded review; the last delivery contained 2 critical static-analysis findings and a traceability matrix covering 70% of the requirements. In acceptance testing the Agency's quality-assurance team found 38 high-severity defects. The contractor's account manager states that the Quality Plan is \"indicative\", that late clarifications from the Agency caused the problems, and requests payment of milestone M4 (EUR 600,000), which falls due in three weeks. Testing with the Member States starts in 10 weeks.\n\nThe Head of Unit asks you for a note (maximum 550 words) covering: 1. your assessment and the facts you must verify; 2. your decision on acceptance and on payment of M4; 3. the contractual escalation steps you propose; 4. measures to restore quality for the remaining 8 months; 5. how you inform the contractor, your hierarchy and the Governance Bodies.",
+          "erwartete_punkte": [
+            "Faktenbasis quantifizieren (Coverage 52/58/61 % vs. 80 %, ca. 30 % ohne Review, 2 kritische Findings, Traceability 70 %, 38 High-Defects) und als systematisches Muster erkennen",
+            "Vertragsprüfung: Ist der Quality Plan bindend (Rangfolge der Vertragsdokumente)? Beweise sichern; Behauptung der späten Agency-Klärungen anhand von Logs prüfen",
+            "Lieferung schriftlich begründet als nicht konform ablehnen; M4 (600.000 EUR) nicht zahlen, bis Abnahmekriterien erfüllt sind; Abstimmung mit dem Anweisungsbefugten (sound financial management)",
+            "Eskalationsleiter: formelle Notice, verbindlicher Recovery-Plan mit Fristen und Messgrößen, dann Vertragsmittel (Liquidated damages, Zahlungsrückbehalt, Austausch von Schlüsselpersonal), zuletzt Teil-/Gesamtkündigung nach Rechtsberatung",
+            "Qualitäts-Gates als Eintrittskriterien für die Abnahme, unabhängige Verifikation der Tool-Berichte, tägliche Defect-Triage, zusätzliche Regressionszyklen vor dem Mitgliedstaaten-Test",
+            "Eigene Agency-Pflichten absichern (Klärungs-SLA), damit keine Gegenansprüche entstehen; Ownership zeigen",
+            "Gesetzlich nötigen Scope (Must-haves) priorisieren",
+            "Kommunikation differenziert: Auftragnehmer formell plus Senior-Treffen, Hierarchie, Governance Bodies mit RAG rot und Optionen, Mitgliedstaaten über übliche Gremien",
+            "Lehren für künftige Verträge: Zahlung an Qualitätskriterien koppeln, KPIs",
+            "Klare Empfehlung und nächste Schritte mit Terminen und Zuständigkeiten"
+          ],
+          "musterantwort": "Note to the Head of Unit: contractor non-compliance with the Quality Plan\n\n1. Assessment\nThe data show a systematic breach, not an incident. Coverage is 19 to 28 points below the 80% requirement, about 30% of merges lack review, two critical findings were delivered and traceability is 30% incomplete. The 38 high-severity defects are the predictable result. Quality is therefore the main threat to the Member State test campaign in ten weeks.\nBefore acting formally, I will verify: (a) that Annex 4 is binding and not merely informative (order of precedence of the contract documents); (b) the evidence: tool reports, repository logs and acceptance records, and that the measurements are reproducible; (c) whether Agency clarifications were really late, using logged requests and response times, so that I can answer the contractor's argument with facts; (d) the acceptance and payment conditions of M4.\n\n2. Acceptance and payment\nI recommend rejecting the delivery as non-compliant, with written reasons, and not authorising payment of M4 (EUR 600,000) until the quality criteria are met. Payment follows acceptance; paying for a non-conforming delivery would weaken our legal position and conflict with sound financial management. I will ask the authorising officer to confirm this position.\n\n3. Contractual escalation\nStep 1, within one week: formal notice of non-compliance, citing the clauses, the evidence and the consequences.\nStep 2, within 10 working days: a binding recovery plan from the contractor with measurable targets, named responsible persons and weekly reporting, approved by the Agency.\nStep 3, if targets are missed: apply the contractual remedies, such as liquidated damages, withholding of payments and replacement of key personnel; as a last resort, partial or full termination of the specific contract, after legal advice.\nThroughout, all communication is written and archived, and legal and procurement colleagues are involved from the start.\n\n4. Restoring quality\n- Quality gates as entry criteria: no delivery enters acceptance unless the automated report shows at least 80% coverage, no critical finding and a complete traceability matrix.\n- Independent verification: Agency QA checks the tool output of every delivery and samples code reviews.\n- Daily defect triage with fix deadlines by severity, and two additional regression cycles before the Member State campaign.\n- Priority to the legally required scope, so that quality effort goes there first.\n- A clarification service level on our side (for example three working days), which removes the contractor's excuse and shows that we own our part.\n- For future contracts: quality criteria as acceptance conditions, part of the payment linked to them, and KPIs.\n\n5. Communication\nContractor: the formal notice, followed by a senior-level meeting to agree the recovery plan; firm but cooperative. Hierarchy: this note and a weekly one-page status. Governance Bodies: at the next Steering Committee I will report quality as red, with options (continue with the recovery plan, reduce scope, adjust the test date) and their cost and risk. Member States will be informed through the usual expert group once the recovery plan is approved.\n\nRecommendation and next steps\nReject the delivery, withhold M4, send the notice this week, obtain the recovery plan within 10 working days and review progress at a checkpoint in week 4. I take ownership of the quality outcome and will report any deviation immediately.",
+          "bewertung": {
+            "Analyse & Faktenbasis": 20,
+            "Vertrags- und Zahlungsentscheidung": 30,
+            "Qualitätsmaßnahmen": 20,
+            "Stakeholder & Governance": 15,
+            "Struktur & Sprache": 15
+          },
+          "fallen": [
+            "Sofort Kündigung androhen, ohne Beweise und Stufenfolge",
+            "M4 zahlen, um den Auftragnehmer 'bei Laune zu halten'",
+            "Eigene Verzögerungen der Agency ignorieren (Gegenanspruch)",
+            "Nur Probleme beschreiben, keine Entscheidung und keine Termine",
+            "Firmen- oder Personennamen nennen"
+          ]
+        },
+        {
+          "id": "SET-01-A2",
+          "titel": "One-page report to the Management Board",
+          "zeit_min": 25,
+          "wortlimit": 350,
+          "kriterien": [
+            "K1",
+            "K7",
+            "K8"
+          ],
+          "prompt": "You prepare the quarterly progress report of a programme of three projects for the Management Board. The members are not technical and read the first page only. Data at the end of the quarter:\n\nProject 1 (system evolution, legal deadline in 11 months): SPI 0.96, CPI 1.01; blocking defects down from 9 to 2; scope on track; main risk: availability of the Member State test environment.\nProject 2 (hosting migration of a component running on end-of-life hardware, vendor support ends in 9 months): SPI 0.78, CPI 0.97; the contractor delivered the target environment 7 weeks late; if migration is not complete two months before support ends, the Agency must buy extended support for about EUR 450,000.\nProject 3 (new statistics feature): SPI 1.00, CPI 1.00; scope not frozen, 11 change requests open.\nProgramme budget: EUR 22.0 million; EUR 9.1 million spent; forecast at completion EUR 22.9 million (+4%, i.e. EUR 0.9 million above the envelope).\n\nWrite the one-page report (maximum 350 words) with: 1. an executive summary of five sentences with the overall RAG status; 2. the RAG status of each project with a one-line reason; 3. the three top risks with mitigation; 4. the decisions you request from the Board.",
+          "erwartete_punkte": [
+            "Executive Summary zuerst: Gesamtstatus (Amber), Kernbotschaft, Entscheidungsbedarf, in fünf Sätzen",
+            "Korrekte Lesart der Kennzahlen: SPI 0,78 = deutlich im Verzug; CPI ca. 1 = Kosten im Plan; Forecast +0,9 Mio. EUR (+4 %)",
+            "RAG je Projekt mit Begründung in einer Zeile (P1 grün, P2 rot, P3 amber wegen ungefrorenem Scope)",
+            "Top-3-Risiken mit konkreter Maßnahme, Eigner und Entscheidungspunkt (EoL-Support, Testumgebung, Scope-Wildwuchs)",
+            "Quantifizierte Konsequenz (EUR 450.000 Extended Support) statt vager Warnung",
+            "Entscheidungen konkret und annehmbar formuliert (Priorisierung bestätigen, Umschichtung bis 0,9 Mio. EUR, Re-Assessment)",
+            "Kein Fachjargon, kurze Sätze, eine Seite; nächster Berichtstermin und Trigger für frühere Meldung"
+          ],
+          "musterantwort": "REPORT TO THE MANAGEMENT BOARD: programme progress, end of quarter\nOverall status: AMBER\n\n1. Executive summary\nThe programme is broadly on track for its legal commitments, but one project is at risk and the budget forecast exceeds the envelope. Of EUR 22.0 million, EUR 9.1 million has been spent. The forecast at completion is EUR 22.9 million, which is EUR 0.9 million (4%) above the envelope. The main concern is the hosting migration: it is seven weeks late, while vendor support for the current hardware ends in nine months. We ask the Board to confirm our priorities and to decide how the gap is covered.\n\n2. Status by project\n- Project 1, system evolution: GREEN. Cost and schedule are close to plan (CPI 1.01, SPI 0.96); blocking defects fell from 9 to 2.\n- Project 2, hosting migration: RED. Schedule index 0.78 after a seven-week supplier delay; cost is on plan (CPI 0.97). A formal recovery plan has been requested.\n- Project 3, statistics feature: AMBER. Cost and schedule are on plan, but scope is not frozen and 11 change requests are open, which threatens the budget later.\n\n3. Top risks and mitigation\n1. Migration not completed before support ends: extended support would cost about EUR 450,000. Mitigation: contractual recovery plan, weekly monitoring, a decision point in eight weeks and a prepared fallback.\n2. Member State test environment unavailable: the test campaign of Project 1 would slip. Mitigation: book slots now, with temporary capacity as back-up.\n3. Uncontrolled scope in Project 3: mitigation: freeze scope within four weeks, apply the change board and defer non-essential requests.\n\n4. Decisions requested\na) Confirm the priority order: legal deadline (Project 1), end-of-life risk (Project 2), then Project 3.\nb) Approve in principle the coverage of the EUR 0.9 million gap. I propose to finance it first by deferring non-essential scope of Project 3, and to cover any remainder through the usual budget-transfer procedure.\nc) Take note of the escalation for Project 2 and of a re-assessment at the next meeting.\n\nNext report in three months, or earlier if triggered.",
+          "bewertung": {
+            "Executive Summary & Priorisierung": 30,
+            "Korrekte Interpretation der Zahlen": 20,
+            "Risiken & Maßnahmen": 20,
+            "Entscheidungsanträge": 20,
+            "Sprache & Kürze": 10
+          },
+          "fallen": [
+            "Zu lang, technischer Jargon, kein Gesamtstatus",
+            "Zahlen nur wiederholen statt zu interpretieren",
+            "Keine konkrete Entscheidungsvorlage an das Board",
+            "Probleme beschönigen (Projekt 2 nicht rot)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SET-02",
+      "titel": "Budget overrun with earned-value figures + tender evaluation and award",
+      "format": "2 Aufgaben (Fall ca. 35 min + Zweitaufgabe ca. 25 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "Pläne, Zeitpläne, Budgets und Reporting",
+        "Fortschritt überwachen, Korrekturmaßnahmen",
+        "Vergabe: Bewertung, Verifikation, Auswahl- und Zuschlagskriterien, Reporting für sound financial management",
+        "Vertragsmanagement und Finanzaufsicht"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-02-A1",
+          "titel": "Cost and schedule forecast with earned-value data",
+          "zeit_min": 35,
+          "wortlimit": 550,
+          "kriterien": [
+            "K1",
+            "K2",
+            "K3",
+            "K4",
+            "K8"
+          ],
+          "prompt": "A system project has a Budget at Completion (BAC) of EUR 6,000,000 and a planned duration of 24 months. The legal go-live date at month 24 cannot move. At the end of month 12 the project controller reports: Planned Value (PV) EUR 3,300,000; Earned Value (EV) EUR 2,700,000; Actual Cost (AC) EUR 3,375,000. A management reserve of EUR 300,000 is still available.\n\nThe analysis shows two causes: rework after failed acceptance tests consumed about 15% more contractor effort than quoted, and Member State requirements changed late. About 80% of the cost is under a specific contract on a \"quoted times and means\" basis.\n\nThe Head of Unit asks for a note for the Project Steering Committee (maximum 550 words): 1. calculate CPI, SPI, CV, SV, EAC, VAC and TCPI and show the formulas; 2. interpret the figures and say whether finishing at BAC is realistic; 3. propose and compare options; 4. give your recommendation and explain what you tell the Governance Bodies.",
+          "erwartete_punkte": [
+            "Korrekte Berechnung mit Formeln: CPI 0,80; SPI 0,82; CV -675.000; SV -600.000; EAC (BAC/CPI) 7,5 Mio.; VAC -1,5 Mio.; TCPI 1,26",
+            "Alternative EAC-Sicht (AC + BAC - EV = 6,675 Mio. bei einmaligem Überschreiten) und Bandbreite statt Punktschätzung",
+            "Interpretation: über Budget und im Verzug; TCPI 1,26 vs. bisher 0,80 macht Rückkehr zum BAC unrealistisch; Reserve von 300.000 deckt nur 20 % der Überschreitung",
+            "Ursachen adressieren (Rework, späte Änderungen), nicht nur Zahlen berichten",
+            "Optionen mit Bewertung: Budget erhöhen, Scope neu baselinen (MoSCoW, Must-haves schützen), Ressourcen aufstocken, vertragliche Rückforderung",
+            "Zeit ist rechtlich fix, also ist Scope die Stellgröße; Mehr Personal allein erhöht Kosten und Rework-Risiko",
+            "Vertragliche Prüfung: Anteil des Reworks durch nicht konforme Lieferungen, Zahlungsrückbehalt, Quoted-times-and-means-Kontrolle",
+            "Ehrliche Meldung an Governance Bodies: Status, Bandbreite, Ursachen, konkrete Entscheidung, Reporting-Rhythmus",
+            "Klare Empfehlung und nächste Schritte mit Terminen"
+          ],
+          "musterantwort": "Note to the Steering Committee: cost and schedule forecast at month 12\n\n1. Calculations (EUR)\n- CPI = EV / AC = 2,700,000 / 3,375,000 = 0.80\n- SPI = EV / PV = 2,700,000 / 3,300,000 = 0.82\n- CV = EV - AC = -675,000; SV = EV - PV = -600,000\n- EAC, current cost performance continues = BAC / CPI = 6,000,000 / 0.80 = 7,500,000\n- EAC, overrun is a one-off = AC + (BAC - EV) = 3,375,000 + 3,300,000 = 6,675,000\n- VAC = BAC - EAC = -1,500,000 (typical case)\n- TCPI to meet BAC = (BAC - EV) / (BAC - AC) = 3,300,000 / 2,625,000 = 1.26\n\n2. Interpretation\nEach euro spent has produced 80 cents of planned work, and only 82% of the work scheduled by now is complete: the project is over budget and behind schedule. A TCPI of 1.26 means that, from now on, we would have to deliver 26% more value per euro than planned, although we have achieved 0.80 so far. Finishing at BAC is not realistic without changing scope or approach. A realistic forecast lies between EUR 6.7 million (one-off overrun) and EUR 7.5 million (trend continues). As the causes, rework and late changes, are not yet removed, I plan with EUR 7.5 million. If the schedule delay is not recovered either, cost could reach about EUR 8.4 million (EAC with CPI and SPI combined); I monitor this but do not plan for it. The reserve of EUR 300,000 covers only 20% of the likely overrun of EUR 1.5 million.\n\n3. Options\nA. Add budget of EUR 1.2 to 1.5 million and keep scope: protects functionality, but needs additional appropriations and leaves the root causes untouched.\nB. Re-baseline scope: protect the legal must-haves and defer lower-priority requirements worth about EUR 0.7 million to a later release. Keeps the go-live date and limits cost; requires Member State agreement.\nC. Add resources to recover time: faster, but raises cost and, with a weak quality process, adds rework. Not recommended alone.\nD. Contractual remedy: contest the share of rework caused by non-conforming deliveries and withhold or recover it. Reduces net cost; takes time and is uncertain.\n\n4. Recommendation and communication\nI recommend B combined with D and a limited, conditional request under A: freeze scope through a change board; remove the rework causes with stricter acceptance criteria; recover the contractor-caused share; defer scope worth EUR 0.7 million; use the EUR 0.3 million reserve; and request EUR 0.5 million conditionally, reduced by any recovery from the contractor. I will report openly to the Governance Bodies: cost red and schedule amber, the forecast range, the root causes, the decision needed today and monthly earned-value reporting.\nNext steps: scope-prioritisation workshop within two weeks, a formal discussion with the contractor on rework within three weeks, and a revised baseline for the next Steering Committee.",
+          "bewertung": {
+            "Korrekte Berechnungen & Formeln": 30,
+            "Interpretation": 20,
+            "Optionen & Empfehlung": 25,
+            "Governance-Kommunikation": 15,
+            "Struktur & Sprache": 10
+          },
+          "fallen": [
+            "Formeln ohne Interpretation oder Interpretation ohne Zahlen",
+            "CPI und SPI verwechseln (EV/AC vs. EV/PV)",
+            "Nur eine EAC-Variante ohne Annahme nennen",
+            "Verschiebung des Go-Live vorschlagen, obwohl rechtlich fix",
+            "Zusätzliches Personal als einzige Lösung"
+          ]
+        },
+        {
+          "id": "SET-02-A2",
+          "titel": "Evaluating tenders under a quality threshold and a conflict-of-interest disclosure",
+          "zeit_min": 25,
+          "wortlimit": 350,
+          "kriterien": [
+            "K1",
+            "K3",
+            "K8"
+          ],
+          "prompt": "A framework contract for testing services (maximum four years) is tendered in an open procedure. The award criterion is the best price-quality ratio: weighting 60% quality and 40% price; minimum quality threshold of 70 out of 100; price score = (lowest price among tenders meeting the threshold / price of the tender) x 100. After the exclusion and selection checks, the evaluation committee reports: Tender A: quality 82, price EUR 1,200,000; Tender B: quality 90, price EUR 1,500,000; Tender C: quality 68, price EUR 900,000.\n\nFurther, (i) the representative of tenderer C phones you and says that the Agency should \"obviously\" choose the cheapest offer; (ii) one committee member tells you that he worked for a subcontractor named in Tender B two years ago; (iii) the Head of Unit proposes to add \"number of similar projects delivered\" as an additional award criterion, to favour experienced tenderers.\n\nWrite a note (maximum 350 words): 1. compute the weighted scores and the ranking, showing the formulas; 2. explain how you handle tenderer C; 3. explain how you handle the committee member's disclosure; 4. respond to the Head of Unit's proposal.",
+          "erwartete_punkte": [
+            "C unter Mindestschwelle (68 < 70), deshalb nicht in den Preisvergleich; niedrigster Preis der verbleibenden Angebote = 1,2 Mio. EUR",
+            "Korrekte Rechnung: Preispunkte A 100, B 80; Gesamt A 89,2, B 86,0; A auf Rang 1",
+            "Kontakt nur schriftlich über den formalen Kanal; keine telefonische Diskussion der Bewertung (Gleichbehandlung, Transparenz)",
+            "Ablehnung von C mit schriftlicher Begründung, Merkmale und Vorteile des Zuschlagsangebots, Rechtsbehelfe, Stillhaltefrist vor Vertragsunterzeichnung",
+            "Interessenkonflikt: sofort Vorsitz und Anweisungsbefugten informieren, Erklärung neu bewerten, Entscheidung dokumentieren, vorsorglich ersetzen bzw. Bewertung überprüfen",
+            "Erfahrung des Bieters ist Eignungs-, nicht Zuschlagskriterium; Reihenfolge Ausschluss, Eignung, Zuschlag",
+            "Kriterien nach Veröffentlichung nicht mehr ändern; Alternative: Erfahrung des angebotenen Teams als Qualitätsmerkmal des Angebots",
+            "Sound financial management (Wirtschaftlichkeit, Effizienz, Wirksamkeit) als Begründung"
+          ],
+          "musterantwort": "1. Ranking\nTender C scores 68, below the minimum quality threshold of 70, so it is rejected and does not enter the price comparison. The lowest price among the remaining tenders is EUR 1,200,000.\n- Price score = (1,200,000 / price) x 100: A = 100; B = 1,200,000 / 1,500,000 x 100 = 80.\n- Total = 0.6 x quality + 0.4 x price score.\n- A = 0.6 x 82 + 0.4 x 100 = 49.2 + 40.0 = 89.2.\n- B = 0.6 x 90 + 0.4 x 80 = 54.0 + 32.0 = 86.0.\nTender A ranks first, B second: A offers the best price-quality ratio, in line with sound financial management (economy, efficiency, effectiveness).\n\n2. Tenderer C\nI do not discuss the evaluation by phone; contacts go through the formal channel, in writing, to protect equal treatment. The cheapest price is not decisive: C failed the quality threshold published in the tender documents. After the award decision, and before signature, C is notified in writing with the reasons, the characteristics and relative advantages of the winning tender and the available remedies; the standstill period is respected where it applies.\n\n3. Conflict of interest\nThe disclosure is correct behaviour and is recorded. I inform the chair and the authorising officer immediately, and the member's declaration is reassessed. The link is old and concerns a subcontractor, not the tenderer, but the procedure must be beyond reproach: the authorising officer decides, on advice; the cautious option is to replace the member and have the others confirm Tender B's scores. Reasons go into the evaluation report.\n\n4. Head of Unit's proposal\nExperience of the tenderer is a selection criterion (technical and professional capacity). Using it again at award stage blurs the stages (exclusion, selection, award) and invites a legal challenge. The published criteria cannot be changed now. For the future, experience can be met through minimum selection requirements or by scoring the proposed team.\n\nRecommendation: award to A, notify B and C formally, document the conflict decision and keep the criteria.",
+          "bewertung": {
+            "Korrekte Bewertung/Rechnung": 30,
+            "Vergaberechtliche Korrektheit": 30,
+            "Umgang mit Konflikt und Druck": 20,
+            "Struktur & Sprache": 20
+          },
+          "fallen": [
+            "C im Preisvergleich mitrechnen oder als 'günstigstes' bevorzugen",
+            "Preisnormierung falsch (durch den günstigsten aller Bieter, nicht der zugelassenen)",
+            "Eignungs- und Zuschlagskriterien vermischen",
+            "Interessenkonflikt herunterspielen oder nicht dokumentieren",
+            "Kriterien nach Veröffentlichung ändern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SET-03",
+      "titel": "Initiation and governance of a new interoperability function + stakeholder communication",
+      "format": "2 Aufgaben (Fall ca. 35 min + Zweitaufgabe ca. 25 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K1",
+        "K2",
+        "K4",
+        "K5",
+        "K7",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "Projekt-Governance definieren und umsetzen",
+        "Teams für große IT-Systeme koordinieren und steuern",
+        "End-to-end-Lieferung ab Initiierung",
+        "Beschaffungsplanung (Rahmenverträge)",
+        "Kommunikation und Zusammenarbeit mit internen und externen Stakeholdern",
+        "Risikomanagement"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-03-A1",
+          "titel": "Initiating a new interoperability function",
+          "zeit_min": 35,
+          "wortlimit": 550,
+          "kriterien": [
+            "K1",
+            "K2",
+            "K4",
+            "K5",
+            "K8"
+          ],
+          "prompt": "A legislative amendment requires a new function that links two existing large-scale systems through the shared matching and identity components of the interoperability architecture. Entry into operation is required in 30 months. The legislative financial statement gives an indicative envelope of EUR 18 million. About 25 national authorities must adapt their own systems. Delivery will use existing framework contracts and three internal teams (architecture, development coordination, operations). You are appointed Project Manager; no project documentation exists yet.\n\nWrite a note to the Head of Unit (maximum 550 words) with: 1. your plan for the first 8 weeks of the Initiating phase (activities, artefacts, decisions); 2. the governance structure you propose (bodies, roles, decision rights, escalation, reporting rhythm, involvement of the Member States); 3. how you treat requirements, architecture, security and data protection from the start; 4. the five main risks and how you manage them; 5. what you ask the Project Steering Committee to approve at the end of initiation.",
+          "erwartete_punkte": [
+            "Initiating-Plan über 8 Wochen: Mandat und Rechtsgrundlage, Stakeholder-Analyse, Business Case, Project Charter, Entwurf Project Handbook, Beschaffungsstrategie, Gate-Entscheidung",
+            "PM²-Vokabular korrekt: Business Case, Project Charter, Project Handbook; Rollen Project Owner, Business Manager, Solution Provider, Project Manager; Project Steering Committee",
+            "Governance mit Entscheidungsrechten, Toleranzen, Eskalationspfad mit Fristen, Reportingrhythmus (monatlich RAG, quartalsweise an Governance Bodies)",
+            "Einbindung der Mitgliedstaaten: Arbeitsgruppe für Schnittstellen, gemeinsamer Testkalender, formale Change Control",
+            "Requirements aus dem Rechtstext ableiten und per MoSCoW priorisieren; Rückwärtsplanung vom fixen Termin (Monat 30)",
+            "Architektur: Wiederverwendung der Matching- und Identitätskomponenten, Architekturautorität, nichtfunktionale Anforderungen",
+            "Security und Datenschutz by design: Klassifizierung, Akkreditierung, DPIA, Einbindung von DSB und Security Officer, Verordnung (EU) 2018/1725",
+            "Fünf Risiken mit Eigner und Reaktion (Schnittstellen, Readiness der Mitgliedstaaten, Kapazität/Umgebungen, Auftragnehmer, Budget)",
+            "Konkrete Genehmigungsliste für das PSC am Ende der Initiierung",
+            "Portfolio-Aspekt: Kapazitäten und Testumgebungen mit anderen Projekten abstimmen"
+          ],
+          "musterantwort": "Note to the Head of Unit: initiation of the new interoperability function\n\n1. First eight weeks (Initiating)\nWeeks 1-2: confirm mandate and legal basis; identify stakeholders; appoint the Project Owner and Business Manager; set up a lean project office.\nWeeks 2-5: analyse the legal text and derive a baseline of high-level requirements, constraints and the fixed date; draft the Business Case (benefits, cost envelope, alternatives, risks); consult the national authorities through the existing expert groups.\nWeeks 5-7: draft the Project Charter (objectives, scope in and out, milestones back-planned from month 30, budget, governance, key risks); outline the Project Handbook; plan procurement, checking whether the existing framework contracts fit the scope and ceiling.\nWeek 8: Steering Committee review and approval to enter Planning.\nAll decisions go into a decision register from day one.\n\n2. Governance\n- Project Steering Committee: Project Owner (chair), Business Manager (user side), Solution Provider (delivery side) and Member State representatives. It decides on the baseline, budget, changes beyond tolerance and go/no-go gates; monthly in the first phase.\n- Roles: the Project Owner is accountable for benefits and the Business Case; the Business Manager represents users and national authorities; the Solution Provider delivers technically; I manage day to day within agreed tolerances.\n- Core team of architecture, security, data protection, procurement, finance, test and operations; weekly.\n- Member States: a working group for interface specifications, a shared test calendar and formal change control.\n- Escalation: team lead, Project Manager, Project Owner, Steering Committee, each step with a time limit of five working days.\n- Reporting: monthly RAG report (time, cost, scope, quality, risk) to the Steering Committee; quarterly summary to the Governance Bodies.\n\n3. Requirements, architecture, security, data protection\nRequirements are traced to articles of the legal text and prioritised (MoSCoW) to protect the must-haves. An architecture authority approves the design, reuses the existing matching and identity components instead of duplicating them and sets non-functional requirements (availability, performance, capacity). Security and data protection are designed in: data classification, security accreditation and a data protection impact assessment are milestones, and the Data Protection Officer and Security Officer are consulted early. Regulation (EU) 2018/1725 applies to the Agency's processing.\n\n4. Main risks\n1. Late or unstable interface specifications: freeze dates and change control.\n2. Member States not ready: early engagement, joint test plans, readiness tracking.\n3. Capacity of teams and test environments shared with other projects: integrated portfolio plan, early slot booking.\n4. Contractor capacity and quality: clear specific contracts, acceptance criteria and a quality plan.\n5. Insufficient budget: bottom-up estimate with contingency, reported to the Steering Committee.\nEach risk has an owner, a response and a review date in the risk register.\n\n5. Approval requested\nApproval of the Business Case and Project Charter, the role appointments, the governance structure, the baseline milestones with the month-30 deadline, release of funds for Planning and the delivery approach.\nNext step: kick-off in week 1; Charter draft in week 6.",
+          "bewertung": {
+            "Initiierung/PM²-Struktur": 25,
+            "Governance": 25,
+            "Architektur/Security/Datenschutz": 20,
+            "Risiken": 15,
+            "Struktur & Sprache": 15
+          },
+          "fallen": [
+            "Sofort Lösungsdesign beschreiben statt Initiierung zu strukturieren",
+            "Rollen und Entscheidungsrechte nicht trennen",
+            "Mitgliedstaaten als reine Empfänger behandeln",
+            "Security und Datenschutz erst am Ende einplanen",
+            "Keine Genehmigungsvorlage am Gate"
+          ]
+        },
+        {
+          "id": "SET-03-A2",
+          "titel": "Stakeholder communication plan and a difficult first message",
+          "zeit_min": 25,
+          "wortlimit": 350,
+          "kriterien": [
+            "K1",
+            "K4",
+            "K7"
+          ],
+          "prompt": "Continue with the project of Exercise 1 (new interoperability function; about 25 national authorities; internal teams; Governance Bodies). The Steering Committee asks for a stakeholder communication plan and for the first message to the national project contacts. The interface specification must be frozen in six months; several national teams have already said that this date is too early because of their own procurement cycles.\n\nWrite (maximum 350 words): 1. a short stakeholder analysis of four groups (what they need from you, what you need from them, channel, frequency); 2. a message of maximum 120 words to the national project contacts announcing the freeze date and inviting feedback; 3. how you collect feedback and decide whether to move the date.",
+          "erwartete_punkte": [
+            "Vier Gruppen mit Interesse/Einfluss, Bedarf in beide Richtungen, Kanal und Frequenz (Governance Bodies/PSC, nationale Kontakte, interne Teams, Auftragnehmer)",
+            "Nachricht kurz (max. 120 Wörter), klar, respektvoll; Datum, Begründung (rechtlicher Termin), Konsequenz nach dem Freeze, Einladung mit Frist, Hinweis auf nächsten Schritt",
+            "Strukturierte Rückmeldung (Vorlage: Einschränkung, Auswirkung, Alternative), Readiness-Übersicht je Land",
+            "Optionen bei Widerstand: Datum halten mit früherem Entwurf, stufenweises Einfrieren, Verschiebung, jeweils mit Auswirkung auf Kosten, Zeit, Risiko",
+            "Entscheidung über Verschiebung liegt beim PSC, nicht beim Projektmanager",
+            "Rückmeldung an alle Beteiligten mit Begründung innerhalb einer Woche",
+            "Ton: verbindlich, aber kooperativ; Verständnis für nationale Zyklen zeigen"
+          ],
+          "musterantwort": "1. Stakeholder analysis\n- Governance Bodies and Steering Committee (high influence, high interest): need transparent status, options and decision papers; I need decisions and support in conflicts. Channel: formal report and short briefing; monthly, and immediately for red items.\n- National project contacts (high influence on delivery): need stable specifications, early notice of changes and a joint test calendar; I need their readiness data and timely feedback. Channel: working group, shared document space, newsletter; every two weeks in design, monthly afterwards.\n- Internal teams (architecture, operations, security): need clear priorities and requirements; I need capacity and expert advice. Channel: weekly core-team meeting and a shared plan.\n- Contractors: need clear requirements and acceptance criteria; I need reliable delivery and early warning. Channel: weekly progress meeting and formal contract communication.\nThe data protection supervisor and other bodies are consulted at defined milestones.\n\n2. Message to national project contacts\nSubject: Interface specification, planned freeze date and your input\nDear colleagues,\nTo protect the legal deadline of the new function, we plan to freeze version 1.0 of the interface specification on [date], six months from now. After that date only changes with a clear legal or security justification will be accepted, through the change board. We know that national planning and procurement cycles differ. Please send us by [date] your constraints and the earliest date by which you can confirm the specification. We will discuss the results at the next working group meeting and inform you of our decision in writing.\nKind regards,\n[Project Manager]\n\n3. Feedback and decision\nI collect structured input with a short template (constraint, impact, proposed alternative) and compare it in a readiness overview by country. If many national teams cannot commit, I analyse options with their impact on cost, schedule and risk: keep the date and publish a draft earlier; freeze the core in stages; or move the date. A move that endangers the legal deadline is not my decision: I present the options with a recommendation to the Steering Committee. The decision and its reasons are communicated to all contacts within one week.",
+          "bewertung": {
+            "Stakeholder-Analyse": 30,
+            "Qualität der Nachricht": 30,
+            "Feedback- und Entscheidungsprozess": 25,
+            "Sprache": 15
+          },
+          "fallen": [
+            "Nachricht zu lang, bürokratisch oder drohend",
+            "Feedback abfragen, aber keinen Entscheidungsprozess nennen",
+            "Verschiebung eigenmächtig zusagen",
+            "Alle Stakeholder gleich behandeln (keine Differenzierung)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SET-04",
+      "titel": "Availability architecture decision for a non-technical audience + closure, handover and lessons learned",
+      "format": "2 Aufgaben (Fall ca. 35 min + Zweitaufgabe ca. 25 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K1",
+        "K2",
+        "K5",
+        "K7",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "End-to-end-Lieferung bis zum Abschluss",
+        "Moderne ICT-Architektur verständlich erklären und Entscheidung vorbereiten",
+        "Berichterstattung an Governance Bodies",
+        "Vertragsmanagement in der Gewährleistungsphase",
+        "Kommunikation mit internen Stakeholdern (Betrieb)"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-04-A1",
+          "titel": "Active-active, cloud or improved failover: decision note for the Management Board",
+          "zeit_min": 35,
+          "wortlimit": 500,
+          "kriterien": [
+            "K1",
+            "K5",
+            "K7",
+            "K8"
+          ],
+          "prompt": "A large-scale system serving border authorities around the clock runs in an active-passive set-up between the operational site and the backup site. Current service levels: availability target 99.9%, RTO 4 hours, RPO 15 minutes. A new regulation raises the expectation to 99.99% and requires faster recovery. Last year there were three unplanned outages with a total of 7 hours. The two sites are several hundred kilometres apart.\n\nThree options are on the table: A) tune the active-passive set-up (automated failover, more frequent data replication), estimated EUR 1.5 million; B) active-active operation across both sites, estimated EUR 7 million investment plus EUR 1.2 million additional annual running cost; C) move the non-classified processing tier to an external cloud provider, estimated EUR 3 million.\n\nConstraint: part of the system handles EU SECRET information, and the system processes personal data subject to Regulation (EU) 2018/1725; security accreditation is mandatory for any new set-up. The members of the Management Board are not technical.\n\nWrite a decision note (maximum 500 words): 1. explain the problem in plain language, including what 99.9% and 99.99% mean in practice; 2. compare the options in terms of benefit, cost and risk; 3. explain the effect of the security and data-protection constraints; 4. recommend a way forward and state the decision you request.",
+          "erwartete_punkte": [
+            "Verfügbarkeit verständlich übersetzen: 99,9 % = ca. 8,8 h/Jahr, 99,99 % = ca. 53 min/Jahr; 7 h Ausfall = ca. 99,92 % erfüllt das heutige Ziel, ist aber ca. 8-mal zu lang für das neue",
+            "RTO und RPO ohne Jargon erklärt (Wiederanlaufzeit, tolerierbarer Datenverlust)",
+            "Optionen fair verglichen: A günstig, schnell, aber Unterbrechung beim Umschalten; B einzig glaubwürdiger Weg zu 99,99 %, aber Komplexität, Latenz/Datenkonsistenz über die Distanz, Kosten; C löst Standortausfall des klassifizierten Teils nicht",
+            "Sicherheitsrahmen: EU SECRET nur in akkreditierten Agency-Einrichtungen, nicht in kommerzieller externer Infrastruktur; neue Set-ups benötigen Akkreditierung",
+            "Datenschutz: Verordnung (EU) 2018/1725, DPIA, DSB, ggf. Konsultation der Aufsichtsbehörde (EDPS)",
+            "Empfehlung gestuft: schnelle Verbesserung (A), Proof of Concept für Active-active des Kerndienstes, Cloud nur für unkritische Umgebungen",
+            "Konkrete Entscheidungsvorlage mit Budgetdeckel und Go/No-go-Termin",
+            "Publikumsgerecht: kurze Sätze, Analogien statt Fachbegriffe, Zahlen mit Bedeutung"
+          ],
+          "musterantwort": "Decision note to the Management Board: availability of the central system\n\n1. The problem in plain terms\nBorder authorities use the system every minute of the day. \"Availability\" is the share of the year in which it works. At 99.9%, about 8.8 hours of downtime a year are acceptable; at 99.99%, only about 53 minutes. Last year we had 7 hours of unplanned outages: that meets today's level (99.92%) but would be about eight times too long under the new expectation. \"Recovery time\" (4 hours today) is how long a restart may take; \"recovery point\" (15 minutes) is how much recent data we may lose. Both must become smaller.\n\n2. Options\nA. Improve the current set-up (EUR 1.5 million): the backup site takes over automatically and data is copied more often. Cheap, fast and fully under our control, but every switch-over still causes a short interruption, so it is unlikely to reach 99.99%.\nB. Both sites work at the same time (EUR 7 million plus EUR 1.2 million a year): if one site fails, the other continues without interruption. This is the only option that can credibly reach 99.99%. Risks: complexity, the distance between the sites (keeping data identical costs speed, or risks data loss) and the skills needed.\nC. External cloud for the non-classified part (EUR 3 million): flexible and quick to scale, but it does not protect the classified part against a site failure, creates dependency on a supplier and raises sovereignty and data protection questions.\n\n3. Security and data protection\nEU SECRET information cannot be processed on commercial external infrastructure; it must stay in accredited Agency facilities. Personal data must be protected under Regulation (EU) 2018/1725, so any move needs a data protection impact assessment, the opinion of the Data Protection Officer and, where necessary, consultation of the supervisor. Any new set-up needs security accreditation before use. This rules out Option C for the sensitive core and limits its value for availability.\n\n4. Recommendation\nA phased approach.\nPhase 1 (0 to 6 months): implement Option A as a quick gain and shorten failover time.\nPhase 2 (6 to 12 months): run a proof of concept of active-active operation for the core matching service, to measure real performance between the sites and the true cost before any full commitment.\nCloud use is limited to non-sensitive environments, such as testing and development, subject to security and data protection review.\nDecisions requested: (1) approve EUR 1.5 million for Phase 1; (2) mandate the proof of concept with a budget cap, reporting back in 12 months with a go/no-go for Option B; (3) confirm that classified data remains in accredited facilities.",
+          "bewertung": {
+            "Verständlichkeit für Laien": 25,
+            "Optionsvergleich": 25,
+            "Security-/Datenschutzrahmen": 20,
+            "Empfehlung & Entscheidungsvorlage": 20,
+            "Sprache": 10
+          },
+          "fallen": [
+            "Technikjargon (RTO, RPO, split-brain) ohne Erklärung",
+            "Cloud als Allheilmittel, EU-SECRET-Beschränkung ignorieren",
+            "Kein Kostenvergleich oder keine Entscheidungsanfrage",
+            "Active-active als 'einfach' darstellen, Distanzproblem verschweigen",
+            "Technische Entscheidung allein treffen statt zur Entscheidung vorzulegen"
+          ]
+        },
+        {
+          "id": "SET-04-A2",
+          "titel": "Project closure, handover to operations and lessons learned",
+          "zeit_min": 25,
+          "wortlimit": 350,
+          "kriterien": [
+            "K1",
+            "K2",
+            "K8"
+          ],
+          "prompt": "A system release went live three months ago. Remaining issues: final acceptance is pending; 5 minor defects are open; the operating documentation is incomplete; the operations unit says it was involved too late and is not ready to take over full support; the contractor's warranty runs for another 9 months; 10% of the contract value (EUR 400,000) is retained until final acceptance; the project team is being reassigned next month; no lessons-learned exercise has been planned.\n\nWrite a note (maximum 350 words): 1. your closure plan and the criteria for closing the project; 2. how you ensure a proper handover to operations; 3. how you treat the warranty and the retained payment; 4. how you run lessons learned and what you do with them.",
+          "erwartete_punkte": [
+            "Abschlusskriterien statt Datum: Abnahme, offene Defects mit Plan, Dokumentation, schriftliche Übernahme durch den Betrieb, Verträge und Budget abgestimmt, Abschlussbericht vom PSC genehmigt",
+            "PM²-Closing-Phase sinngemäß: Abschlussbericht, Übergabe, Freigabe des Teams, Archivierung",
+            "Handover-Plan: Runbooks, Monitoring, Backup/Recovery, Schulung mit Shadowing, Supportmodell, Hypercare (4-6 Wochen), Checkliste mit unterzeichneter Übernahme",
+            "Eingeständnis, dass der Betrieb früher einzubinden war, und konkrete Korrektur (Ownership)",
+            "Gewährleistung: Defects dem Vertrag zuordnen, Fristen, Rückbehalt (400.000 EUR) erst nach Abnahme und Verifikation, anteilig bei Nichtbehebung; Verantwortlicher im Betrieb nach Projektende",
+            "Lessons Learned strukturiert, zeitnah, mit Team, Betrieb, Auftragnehmer und Mitgliedstaaten; 5-8 umsetzbare Lehren mit Eigner",
+            "Ergebnisse in Vorlagen und Checklisten überführen und beim nächsten Projekt abfragen",
+            "Team gestaffelt freigeben, Wissensträger bis zur Übergabe halten"
+          ],
+          "musterantwort": "1. Closure plan and criteria\nI close the project when criteria are met, not by default on the planned date: (a) final acceptance signed against the agreed acceptance criteria; (b) open defects fixed, or formally accepted with a dated plan and an owner; (c) documentation complete and approved; (d) handover accepted in writing by operations; (e) contracts, budget and commitments reconciled; (f) closure report approved by the Steering Committee. I propose a closing date in four weeks with a short action list and owners. The team is released in stages so that key knowledge holders stay until the handover is complete.\n\n2. Handover to operations\nOperations should have been involved from planning; I acknowledge this and correct it now. With the operations manager I agree a handover plan: operational documentation (runbooks, monitoring, backup and recovery procedures); training with hands-on shadowing; a defined support model with escalation to the contractor and to development; and a hypercare period of four to six weeks in which the project team still supports. Operations signs a handover checklist; unresolved gaps are listed as conditions, not ignored.\n\n3. Warranty and retained payment\nThe five minor defects are recorded under the warranty, with severity and fix times from the contract. The retained EUR 400,000 is released only after final acceptance and verification of the fixes; if defects are not remedied, payment is withheld proportionately. With finance and legal colleagues I confirm the warranty end date. After closure, a named owner in operations logs warranty claims, and a review takes place before the warranty ends.\n\n4. Lessons learned\nWithin two weeks, while the team is still available, I run a structured session with the team, operations, the contractor and Member State representatives: what worked, what did not, why, and what we change. Results go into the closure report as five to eight actionable lessons, each with an owner, for example: involve operations at initiation; link payment to quality gates; freeze interface specifications earlier. The report goes to the Governance Bodies and the unit; the lessons are built into templates and checklists and checked at the next initiation.",
+          "bewertung": {
+            "Abschlusskriterien": 25,
+            "Handover": 25,
+            "Gewährleistung & Zahlung": 20,
+            "Lessons Learned": 20,
+            "Sprache": 10
+          },
+          "fallen": [
+            "Projekt formal schließen, obwohl Betrieb nicht übernahmebereit",
+            "Rückbehalt ohne Verifikation der Fixes freigeben",
+            "Lessons Learned als Pflichtübung ohne Eigner und Folgemaßnahmen",
+            "Team sofort vollständig abziehen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SET-05",
+      "titel": "Post-go-live defect and possible security incident (one scenario, four sub-questions)",
+      "format": "1 Szenario mit 4 Teilfragen (60 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K1",
+        "K3",
+        "K5",
+        "K6",
+        "K7",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "Risiken, Issues und Compliance mit Stakeholder-Follow-up",
+        "Probleme lösen, Korrekturmaßnahmen",
+        "Teams für große IT-Systeme koordinieren und steuern",
+        "Vertragsmanagement: Gewährleistung, Service Levels, Durchsetzung der Pflichten des Auftragnehmers",
+        "Kommunikation mit internen und externen Stakeholdern"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-05-A1",
+          "titel": "Major production defect and suspected misuse three days after go-live",
+          "zeit_min": 60,
+          "wortlimit": 600,
+          "kriterien": [
+            "K1",
+            "K3",
+            "K5",
+            "K6",
+            "K7",
+            "K8"
+          ],
+          "prompt": "Scenario. Three days after the go-live of a major release of a central border system, several Member States report that about 8% of queries return no result or time out during peak hours, and response times have tripled. On the same morning, the security operations team detects an unusual pattern of authenticated requests from one national access point: very high volume, searches for many different persons, outside normal working hours. It is unclear whether credentials have been compromised.\n\nThe release was delivered by an external contractor under a contract that includes a 12-month warranty and service levels. A rollback to the previous release is technically possible but takes 6 hours of downtime and would affect all users; the contractor promises a hotfix within 48 hours, but it is untested. The Executive Director asks for a first report within two hours, and a journalist has asked about \"a possible data leak\". The Project Owner is travelling. You are the Project Manager and the most senior project representative on site.\n\nAnswer the following four questions in one document (maximum 600 words in total; about 150 words each): 1. What are your actions and priorities in the first four hours, and who does what? 2. How do you decide between rollback, hotfix and continuing as is, and who decides? 3. How do you handle the possible personal data breach and the external communication? 4. How do you hold the contractor accountable and learn from the incident afterwards?",
+          "erwartete_punkte": [
+            "Priorität: Daten schützen und Dienst wiederherstellen; Major-Incident-Verfahren auslösen, Incident Manager aus dem Betrieb benennen, eigene Rolle klar (Koordination Projekt, Auftragnehmer, Stakeholder)",
+            "Sofortmaßnahmen: verdächtigen Zugangspunkt beschränken, Credentials sperren, Logs sichern; gemeinsame Bridge mit Auftragnehmer; DSB und Security Officer alarmieren; Erstbericht an die Leitung nach 2 Stunden, Entscheidungslog",
+            "Zwei Probleme trennen: Performance-Defekt und Missbrauchsverdacht; Sicherheitsmaßnahme unabhängig von der Release-Entscheidung",
+            "Optionenbewertung Rollback / Hotfix / Weiterbetrieb nach Nutzerauswirkung, Risiko, Zeit, Umkehrbarkeit; Hotfix zuerst in Vorproduktion testen, Rollback als Rückfallebene mit Go/No-go-Checkpoint",
+            "Entscheidungsbefugnis: Project Owner bzw. delegierte Person der Leitung mit Zustimmung des Betriebsleiters; Projektmanager bereitet Optionen und Empfehlung vor",
+            "Datenschutzverletzung: DSB führt Bewertung, Meldung an die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden, genaue Rechtsgrundlage prüfen, betroffene nationale Behörde direkt kontaktieren",
+            "Externe Kommunikation: eine Stimme, Presseanfrage an die Pressestelle weiterleiten, keine Spekulation; Mitgliedstaaten über etablierten Sicherheitskanal nach Need-to-know",
+            "Vertragsdurchsetzung: formale Erfassung unter Gewährleistung/SLA, schriftliche Root-Cause-Analyse mit Frist, Nachbesserung ohne Kosten, Service Credits/Liquidated damages nach Faktenlage",
+            "Blameless Post-Incident-Review, Maßnahmen mit Eignern, Bericht an Governance Bodies; Ownership für das Follow-up"
+          ],
+          "musterantwort": "1. First four hours\nPriority: protect data and restore service, in that order. I trigger the major-incident procedure and ask operations to appoint an incident manager; I coordinate project, contractor and stakeholder communication. In parallel: (a) the security team restricts the suspicious access point, revokes the credentials concerned and preserves the logs as evidence; (b) the technical team and the contractor analyse the performance degradation on a joint bridge with updates every 30 minutes; (c) the Data Protection Officer and the Security Officer are alerted; (d) I inform the Head of Unit now and send the Executive Director a short first report at two hours: facts, unknowns, actions and the time of the next update. I keep a time-stamped decision log and do not speculate about causes.\n\n2. Rollback, hotfix or continue\nI treat two separate problems: the performance defect and the suspected misuse. Blocking the access point does not depend on the release decision. For the defect I compare options by user impact, risk, time and reversibility. Continuing is acceptable only if degraded service stays within agreed limits and critical queries are unaffected. Rollback gives certainty but means six hours of downtime for everyone. An untested hotfix is risky, so I would have the contractor test it in pre-production first, with a go/no-go checkpoint and rollback as the fallback. The decision belongs to the Project Owner or, in absence, the person delegated by the Head of Unit, with the agreement of the operations manager. I prepare options and a recommendation within one hour, and Member States are warned of any downtime.\n\n3. Personal data breach and communication\nWhether a breach occurred is established by the security investigation, but I treat it as possible from the start. The Data Protection Officer leads the assessment. If personal data was affected, the supervisor must be notified without undue delay and, where feasible, within 72 hours; I confirm the exact obligations under the legal basis of the system. The national authority that owns the access point is contacted directly. Communication has one voice: I do not answer the journalist but pass the request to the press office with a short factual line: we are aware of the reports and are investigating; no confirmation until facts are verified. Member States are informed through the established security channel on a need-to-know basis.\n\n4. Accountability and learning\nI record the incident formally under the contract and ask the contractor for a written root-cause analysis and corrective plan by a set deadline. Under the warranty and the service levels, defects are corrected at no cost; service credits or liquidated damages are assessed once the facts are established, and I make no accusation before the analysis. Within two weeks a blameless post-incident review covers technical cause, test gaps, process and communication. Actions with owners go to the Project Owner and the unit. I take ownership of the follow-up and report the results to the Governance Bodies.",
+          "bewertung": {
+            "Sofortmaßnahmen & Rollen": 25,
+            "Entscheidungslogik Rollback/Hotfix": 25,
+            "Datenschutz & Kommunikation": 20,
+            "Vertrag & Lernen": 15,
+            "Struktur & Sprache": 15
+          },
+          "fallen": [
+            "Sicherheitsvorfall und Performance-Defekt vermischen",
+            "Selbst mit der Presse sprechen oder Datenleck bestätigen/dementieren",
+            "Hotfix ungetestet in Produktion einspielen",
+            "Entscheidung allein treffen statt Befugnis klären",
+            "Meldepflicht an die Aufsichtsbehörde vergessen",
+            "Schuldzuweisung an den Auftragnehmer vor der Ursachenanalyse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SET-06",
+      "titel": "Cross-unit conflict without authority + competency question (STAR)",
+      "format": "Fall (ca. 35 min) + kurze Kompetenz-/Wertefrage mit STAR (ca. 25 min)",
+      "gesamt_min": 60,
+      "kriterien": [
+        "K4",
+        "K6",
+        "K7",
+        "K8"
+      ],
+      "abgedeckte_aufgaben": [
+        "Teams über Einheiten hinweg koordinieren ohne Weisungsbefugnis",
+        "Kommunikation und Zusammenarbeit mit internen Stakeholdern",
+        "Probleme lösen, Eskalation, Korrekturmaßnahmen",
+        "Werte: We act together as one, We take ownership, We get the job done"
+      ],
+      "aufgaben": [
+        {
+          "id": "SET-06-A1",
+          "titel": "Environment dispute with the infrastructure unit",
+          "zeit_min": 35,
+          "wortlimit": 500,
+          "kriterien": [
+            "K4",
+            "K6",
+            "K7",
+            "K8"
+          ],
+          "prompt": "Your project needs a new pre-production environment from the infrastructure unit by the end of next month, because the first joint test campaign with the Member States starts in six weeks. The head of the infrastructure unit refuses: her team is committed to an audit remediation and a maintenance window, your request was \"never planned\", and your project is \"not a priority for us\". The operations unit adds that your design increases their support burden. You have no line authority over either unit, the Project Owner is travelling for two weeks, and a delay would affect a legal milestone.\n\nWrite a note to your Head of Unit (maximum 500 words) covering: 1. your analysis of the positions and interests of the parties; 2. what you do in the next five working days to resolve the issue without authority; 3. when and how you escalate; 4. the compromise options you can offer; 5. how your approach reflects the Agency values \"We act together as one\" and \"We take ownership\".",
+          "erwartete_punkte": [
+            "Positionen und Interessen trennen (Infrastruktur: Auditfrist und Stabilität; Betrieb: tragfähiger Support; Projekt: rechtlicher Meilenstein); Konflikt als Ressourcenkonflikt, nicht persönlich",
+            "Eigenen Anteil eingestehen (Anfrage kam spät) - Ownership",
+            "Konkreter 5-Tage-Plan: persönliches Gespräch, zuerst zuhören, Fakten (Termin, minimale Spezifikation), Betrieb früh in Design und Übergabe einbinden, technische Alternativen, gemeinsamer Vorschlag, schriftliche Vereinbarung",
+            "Einfluss ohne Weisungsbefugnis: Interessen, Fakten, Angebote, Transparenz statt Druck",
+            "Eskalation: nicht zuerst und nicht über ihren Kopf; vorher offen ankündigen; Priorisierung zwischen rechtlichem Termin und interner Arbeit gehört der gemeinsamen Vorgesetztenebene; Optionen statt Beschwerde",
+            "Kompromissoptionen: kleinere Umgebung, späterer Slot mit verschobenem Teststart, temporäre Kapazität durch das Projekt, vorbereitete Konfiguration/Automatisierung, externe Kapazität",
+            "Werte konkret mit Verhalten belegt (act together as one, take ownership), nicht nur zitiert",
+            "Empfehlung mit Frist und nächstem Entscheidungspunkt"
+          ],
+          "musterantwort": "Note to the Head of Unit: pre-production environment for the joint test campaign\n\n1. Analysis\nThe infrastructure unit's position is: no capacity, and the request was unplanned. Its interest is to protect commitments with a hard deadline (the audit remediation) and service stability. The operations unit's position is that my design increases its support effort; its interest is a supportable system and a fair workload. My interest, and the Agency's, is to protect the legal milestone. These interests are not incompatible: both units want predictability, and I accept that my request came late. This is a conflict between legitimate priorities, not a personal one.\n\n2. Next five working days\nDay 1: I meet the head of the infrastructure unit in person, listen first, acknowledge her constraints and ask what minimum would be possible and what she needs from me. I bring facts: the legal milestone, the exact specification (it may be smaller than assumed) and the date it is needed.\nDay 2: I meet operations to understand the concern concretely, invite them into the design review and agree a handover plan with the support documentation they need.\nDay 3: I check technical alternatives with the architecture team: a reduced environment, reuse of an existing one in a free slot, automated provisioning, or external capacity under an existing framework contract.\nDay 4: I prepare a one-page joint proposal with cost, risk and effort for each party.\nDay 5: joint meeting to agree a plan, confirmed in writing.\n\n3. Escalation\nI do not escalate first, and I do not bypass her. I tell her openly that I will escalate if we have no agreement by day 5, and why: the trade-off between a legal milestone and internal work is neither mine nor hers alone to decide. As the Project Owner is away, I brief you now and propose that you and her line manager take the decision. The escalation comes with options and a recommendation, not as a complaint.\n\n4. Compromise options\n(a) A smaller environment now, scaled up later. (b) A slot after the maintenance window, with the test campaign start moved by one week if the Member States agree. (c) Temporary extra capacity financed by the project. (d) My team prepares the configuration and automation scripts, reducing the infrastructure unit's effort. (e) Operations joins the design early, in exchange for a joint support concept.\n\n5. Values\nActing together as one: I look for a solution that serves the Agency's goal rather than my project, give both units visibility and share the credit. Taking ownership: I acknowledge my late request, do the preparatory work myself and stay accountable for the result, including an honest recommendation if the timeline is endangered.\n\nRecommendation: the joint proposal on day 5; if it fails, your decision by day 7.",
+          "bewertung": {
+            "Analyse der Interessen": 20,
+            "Vorgehen ohne Autorität": 30,
+            "Eskalationslogik": 20,
+            "Kompromisse": 15,
+            "Werte & Sprache": 15
+          },
+          "fallen": [
+            "Sofort eskalieren oder die Leitung übergehen",
+            "Dem anderen Bereich Schuld zuweisen",
+            "Eigenen Fehler (späte Anfrage) verschweigen",
+            "Werte nur zitieren, nicht mit Handlung belegen",
+            "Kein konkreter Zeitplan und keine Alternativen"
+          ]
+        },
+        {
+          "id": "SET-06-A2",
+          "titel": "Competency question (STAR): delivering through people without authority",
+          "zeit_min": 25,
+          "wortlimit": 350,
+          "kriterien": [
+            "K6",
+            "K7",
+            "K8"
+          ],
+          "prompt": "Competency question (values: \"We act together as one\" and \"We take ownership\"). Describe a real situation from your career in which you had to deliver a result that depended on people over whom you had no authority, and where your first approach did not work. Use the STAR structure (Situation, Task, Action, Result). Do not name any organisation, person, place or product. Maximum 350 words. Include a concrete, measurable result and say what you learned.",
+          "erwartete_punkte": [
+            "STAR sauber getrennt: Situation und Aufgabe kurz (ca. 20 %), Handlung ausführlich (ca. 50 %), Ergebnis mit Zahl, Lernerfolg",
+            "Ich-Perspektive: eigene Handlungen, nicht 'wir' für alles",
+            "Der erste Ansatz scheitert und wird ehrlich benannt; Kurskorrektur durch Zuhören",
+            "Hindernisse der anderen konkret beseitigt (Werkzeug, Unterstützung, Terminanpassung)",
+            "Transparenz und Eskalation früh mit Optionen, nicht erst zur Frist",
+            "Messbares Ergebnis (Quote, Zeit, Fehlerrate) und nachhaltiger Effekt",
+            "Vollständig anonymisiert (keine Organisation, Person, Ort, Produkt)",
+            "Explizite Verbindung zu den Werten ohne Phrasendrescherei"
+          ],
+          "musterantwort": "Situation\nI coordinated the replacement of a case-processing platform used by 12 regional offices. The migration required each office's IT team to clean and export its data by a fixed date linked to a legal reporting deadline. None of these teams reported to me, and each had its own priorities.\n\nTask\nI was responsible for a complete, validated data migration within 14 weeks, with no line authority and no budget to buy capacity from the offices.\n\nAction\nMy first step was an email with a deadline and a template. After three weeks only 3 of 12 offices had responded. I realised that I had asked for effort without understanding their constraints, so I phoned each office and listened. Two obstacles emerged: lack of staff time at month-end, and uncertainty about the data quality rules. I took ownership of both. I built an automated validation script and shared it, so that offices could check their data in minutes instead of days. I offered one of my team members for two days of on-site support to the three smallest offices. I moved deadlines to avoid each office's month-end peak. I set up a weekly 20-minute call with a shared dashboard that showed progress by office without ranking anyone, and the two best-prepared offices shared their approach with the others. When two offices still fell behind, I informed my sponsor early, with facts and options, rather than at the deadline.\n\nResult\nEleven of 12 offices completed on time; the last finished nine days later with a temporary workaround. Data errors found after go-live were under 0.5%, against the 3% expected from the earlier pilot. The go-live took place without affecting the legal reporting deadline, and the programme office adopted the approach as a template.\n\nLearning\nI learned to start from the interests of the people who control the resources, to remove their obstacles before pushing deadlines, and to escalate early with options. That is how I put \"acting together as one\" and \"taking ownership\" into practice.",
+          "bewertung": {
+            "STAR-Struktur": 25,
+            "Eigene Handlung/Ownership": 25,
+            "Zusammenarbeit ohne Autorität": 20,
+            "Messbares Ergebnis & Lernen": 20,
+            "Anonymisierung & Sprache": 10
+          },
+          "fallen": [
+            "Erfundene Geschichte lernen: Die Musterantwort ist nur ein Strukturbeispiel; im Test das eigene, wahre Beispiel verwenden (Rückfragen sind möglich)",
+            "Zu viel Situation, zu wenig Handlung",
+            "Kein messbares Ergebnis",
+            "Nur 'wir' statt 'ich'",
+            "Namen von Arbeitgebern, Orten oder Produkten"
+          ]
+        }
+      ]
+    }
+  ],
+  "antwort_bausteine": [
+    {
+      "gruppe": "Eine Note eröffnen",
+      "zeilen": [
+        "Purpose: this note sets out the situation, the options and my recommendation, and asks for a decision on [x] by [date].",
+        "In summary, the project is [RAG] because of [one cause]; I recommend [action].",
+        "Where information is missing, I state my assumption and how I will verify it."
+      ]
+    },
+    {
+      "gruppe": "Optionen rahmen",
+      "zeilen": [
+        "I see three options, assessed against cost, time, risk and legal compliance.",
+        "The date is fixed by law; scope is therefore the variable, and the must-haves are protected.",
+        "Option B offers the best balance of risk and cost, subject to [condition]."
+      ]
+    },
+    {
+      "gruppe": "Empfehlen",
+      "zeilen": [
+        "I recommend [option] because it protects the legal must-haves at the lowest residual risk.",
+        "Next steps: (1) [action] by [date], owner [role]; (2) ...; (3) ...; I will report back at [forum].",
+        "I take ownership of the follow-up and will report any deviation immediately."
+      ]
+    },
+    {
+      "gruppe": "Eskalieren",
+      "zeilen": [
+        "If we have no agreement by [date], I will escalate to [role] with options, not as a complaint.",
+        "This decision exceeds my tolerance and belongs to the Steering Committee; I submit it with a recommendation.",
+        "I have informed [role] in advance, so that there is no surprise."
+      ]
+    },
+    {
+      "gruppe": "Vertragssprache",
+      "zeilen": [
+        "Reject the delivery as non-compliant with the acceptance criteria and withhold the milestone payment until they are met.",
+        "Issue a formal notice of non-compliance, citing the clauses concerned and setting a deadline for remedy.",
+        "Require a binding recovery plan with measurable targets, named responsible persons and weekly reporting.",
+        "If targets are missed, apply the contractual remedies, including liquidated damages and replacement of key personnel, after legal advice.",
+        "Payment follows acceptance against agreed acceptance criteria, in line with sound financial management."
+      ]
+    },
+    {
+      "gruppe": "Governance",
+      "zeilen": [
+        "The Project Steering Committee decides on baseline changes beyond tolerance; I manage within the agreed tolerances.",
+        "Reporting uses a RAG status for time, cost, scope, quality and risk, with a clear decision request.",
+        "No change to the baselined scope without impact analysis and approval by the change board.",
+        "Each risk has an owner, a response, a trigger and a review date; a realised risk becomes an issue."
+      ]
+    },
+    {
+      "gruppe": "Earned Value",
+      "zeilen": [
+        "CPI = EV / AC; SPI = EV / PV; EAC = BAC / CPI if current cost performance continues.",
+        "TCPI = (BAC - EV) / (BAC - AC) shows the efficiency needed to finish within budget."
+      ]
+    },
+    {
+      "gruppe": "Werte / STAR",
+      "zeilen": [
+        "Situation, Task, Action, Result, Learning: one concrete number in the result.",
+        "I acknowledged my share of the problem, listened to their constraints and removed their obstacles first."
+      ]
+    }
+  ],
+  "zeitstrategie": {
+    "grundregel": "Ein Satz pro Deliverable reicht für Punkte; eine fehlende Nummer kostet mehr als ein schwacher Absatz. Immer mit Empfehlung und nächsten Schritten enden.",
+    "variante_2_aufgaben": [
+      {
+        "von_min": 0,
+        "bis_min": 3,
+        "aktion": "Beide Aufgaben komplett lesen; Wortlimits, nummerierte Deliverables und Zahlen unterstreichen; Notizblock öffnen."
+      },
+      {
+        "von_min": 3,
+        "bis_min": 8,
+        "aktion": "Aufgabe 1: Gliederung auf dem Notizblock (Überschriften = Nummern der Deliverables, je 2-3 Stichpunkte, Rechnungen vorab ausrechnen)."
+      },
+      {
+        "von_min": 8,
+        "bis_min": 30,
+        "aktion": "Aufgabe 1 schreiben (ca. 22 min; bei 500-550 Wörtern ca. 25 Wörter/min). Struktur: Kurzlage, nummerierte Abschnitte, Empfehlung, nächste Schritte."
+      },
+      {
+        "von_min": 30,
+        "bis_min": 33,
+        "aktion": "Aufgabe 1 prüfen: alle Deliverables abgehakt? Wortzahl unter Limit? Zahlen korrekt? Anonymisierung (keine Firmen, Unis, Orte, Arbeitgeber)?"
+      },
+      {
+        "von_min": 33,
+        "bis_min": 36,
+        "aktion": "Aufgabe 2: Gliederung auf dem Notizblock."
+      },
+      {
+        "von_min": 36,
+        "bis_min": 53,
+        "aktion": "Aufgabe 2 schreiben (ca. 17 min; 350 Wörter)."
+      },
+      {
+        "von_min": 53,
+        "bis_min": 57,
+        "aktion": "Aufgabe 2 prüfen: Deliverables, Limit, Zahlen, Anonymisierung."
+      },
+      {
+        "von_min": 57,
+        "bis_min": 60,
+        "aktion": "Puffer: letzter Anonymisierungs-Scan beider Antworten (Ortsnamen, Firmennamen, Produktnamen), Tippfehler, dann abgeben."
+      }
+    ],
+    "variante_1_szenario_4_teilfragen": [
+      {
+        "von_min": 0,
+        "bis_min": 4,
+        "aktion": "Szenario zweimal lesen; vier Teilfragen und Wortbudget (ca. 150 je Frage) notieren."
+      },
+      {
+        "von_min": 4,
+        "bis_min": 10,
+        "aktion": "Gliederung: pro Teilfrage 3 Stichpunkte; Entscheidungsbefugnis und Fristen markieren."
+      },
+      {
+        "von_min": 10,
+        "bis_min": 50,
+        "aktion": "Vier Teilfragen schreiben, je ca. 10 Minuten; nach jeder Frage Wortzahl prüfen."
+      },
+      {
+        "von_min": 50,
+        "bis_min": 57,
+        "aktion": "Gesamtprüfung: Konsistenz zwischen den Teilfragen, Limit insgesamt, Zahlen, Anonymisierung."
+      },
+      {
+        "von_min": 57,
+        "bis_min": 60,
+        "aktion": "Puffer und Abgabe."
+      }
+    ],
+    "wenn_zeit_knapp": "Abschnitte kürzen, nicht weglassen: lieber 3 Sätze zu jedem Deliverable als 8 Sätze zu zweien. Zuletzt gehören Empfehlung und nächste Schritte in jede Antwort."
+  }
+}

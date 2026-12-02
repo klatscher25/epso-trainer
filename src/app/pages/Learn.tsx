@@ -3,16 +3,16 @@ import { Page } from '../components/Page';
 import { lessons } from '../data';
 import { usePkg } from '../state';
 
-const GROUPS: Record<string, string> = { start: 'Start', logik: 'Logiktests', aufsatz: 'Aufsatz' };
+const GROUPS: Record<string, string> = { start: 'Start', logik: 'Logiktests', aufsatz: 'Aufsatz', 'eulisa-pm': 'eu-LISA' };
 
 export function Learn() {
   const [pkg] = usePkg();
   const [f, setF] = useState<'all' | 'logik' | 'pkg' | 'aufsatz'>('all');
-  const shown = lessons.filter((l) => l.group === 'start' || (f === 'all' ? l.group === 'logik' || l.group === pkg.id : f === 'pkg' ? l.group === pkg.id : l.group === f));
+  const shown = lessons.filter((l) => l.group === 'start' || (f === 'all' ? (!pkg.noLogic && l.group === 'logik') || l.group === pkg.id || (!!pkg.noLogic && l.group === 'aufsatz') : f === 'pkg' ? l.group === pkg.id : l.group === f));
   return (
     <Page title="Lernen">
       <div class="chips">
-        {([['all', 'Alle'], ['logik', 'Logik'], ['pkg', 'Fachtest'], ['aufsatz', 'Aufsatz']] as const).map(([k, t]) => (
+        {([['all', 'Alle'], ['logik', 'Logik'], ['pkg', pkg.eulisa ? 'eu-LISA' : 'Fachtest'], ['aufsatz', 'Aufsatz']] as const).map(([k, t]) => (
           <button key={k} class={`chip-btn ${f === k ? 'on' : ''}`} onClick={() => setF(k)}>{t}</button>
         ))}
       </div>

@@ -2,6 +2,7 @@ import { go } from '../routes';
 import { typesOf, orderedPackages, useEvents, usePkg, useKV } from '../state';
 import { accuracy, answersOf, groupKey, streak } from '../stats';
 import { TESTS } from '../examConfig';
+import { EULISA_TEST_DATE, daysUntil } from '../eulisa';
 import { IconGear } from '../components/icons';
 
 const LOGIC = ['verbal', 'numerical', 'abstract'] as const;
@@ -31,12 +32,13 @@ export function Home() {
       <div class="seg" role="group" aria-label="Paket">
         {orderedPackages().map((p) => (
           <button key={p.id} class={p.id === pkg.id ? 'on' : ''} aria-pressed={p.id === pkg.id} data-testid={`pkg-${p.id}`} onClick={() => setPkg(p.id)}>
-            {p.id === 'ast3-daten' ? 'AST3' : p.id === 'cast-fg4' ? 'CAST FG IV' : 'AD8 KI'}
+            {p.id === 'eulisa-pm' ? 'eu-LISA' : p.id === 'ast3-daten' ? 'AST3' : p.id === 'cast-fg4' ? 'CAST FG IV' : 'AD8 KI'}
           </button>
         ))}
       </div>
       <p class="muted small">{pkg.title}</p>
 
+      {pkg.eulisa ? <EulisaTiles done={doneKind('field')} streakDays={st} /> : <>
       <section class="card logic-card" aria-label="Logiktests">
         <div class="row"><b>Logiktests – gelten für alle Pakete</b><span class="muted">Priorität 1</span></div>
         <div class="bar"><i style={`width:${Math.round(la.acc * 100)}%`} /><u style="left:50%" title="Bestehensgrenze 50 %" /></div>
@@ -71,6 +73,30 @@ export function Home() {
         <button class="tile" data-testid="tile-progress" onClick={() => go('progress')}><span class="t1">Fortschritt</span><span class="t2">Statistik, Fehlerliste</span></button>
         <button class="tile wide" data-testid="tile-essay" onClick={() => go('essay')}><span class="t1">Aufsatz</span><span class="t2">Schreiben üben</span></button>
       </div>
+      </>}
     </div>
+  );
+}
+
+function EulisaTiles({ done, streakDays }: { done: boolean; streakDays: number }) {
+  const days = daysUntil(EULISA_TEST_DATE, Date.now());
+  return (
+    <>
+      <a class="tile start-link" href="#/learn/start-00-welcher-test" data-testid="tile-start"><span class="t1">Welcher Test wofür?</span><span class="t2">Kurzüberblick und eu-LISA-Leitfaden</span></a>
+      <div class="tiles">
+        <button class="tile big" data-testid="tile-eulisa-exam" onClick={() => go('eulisa')}>
+          <span class="t1">Probeprüfung (60 Min.)</span>
+          <span class="t2">6 Sets + 4 Fälle · Timer, Notizblock · Test am 22.12.2026 (noch {days} Tage)</span>
+        </button>
+        <button class="tile" data-testid="tile-eulisa-short" onClick={() => go('eulisa/short')}><span class="t1">Kurzfragen</span><span class="t2">7 Fragen, Kernpunkte</span></button>
+        <button class="tile" data-testid="tile-eulisa-ref" onClick={() => go('eulisa/ref')}><span class="t1">Formulierungen &amp; Zeitplan</span><span class="t2">Bausteine, Zeitstrategie</span></button>
+        <button class="tile" data-testid="tile-daily-field" onClick={() => go('daily/field')}>
+          <span class="t1">5 Fragen Wissens-Drill</span><span class="t2">{done ? '✓ heute erledigt' : '🔥 ' + streakDays + (streakDays === 1 ? ' Tag' : ' Tage') + ' Serie'}</span>
+        </button>
+        <button class="tile" data-testid="tile-practice" onClick={() => go('practice')}><span class="t1">Wissens-Drill</span><span class="t2">MC mit Erklärung, kein Testformat</span></button>
+        <button class="tile" data-testid="tile-learn" onClick={() => go('learn')}><span class="t1">Lernen</span><span class="t2">Lektionen</span></button>
+        <button class="tile" data-testid="tile-progress" onClick={() => go('progress')}><span class="t1">Fortschritt</span><span class="t2">Statistik, Probeprüfungen</span></button>
+      </div>
+    </>
   );
 }

@@ -21,11 +21,12 @@ export function Explanation({ q }: { q: Q }) {
   }
   if (q.frmcq) {
     const f = q.frmcq;
+    const de = f.pkg === 'eulisa-pm'; // deutsche Erklärungen
     return (
       <div class="expl">
-        <h3>Explanation</h3>
-        <p lang="en">{f.explanation}</p>
-        {f.source ? <p class="src">Quelle: <a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.title}</a></p> : null}
+        <h3>{de ? 'Erklärung' : 'Explanation'}</h3>
+        <p lang={de ? 'de' : 'en'}>{f.explanation}</p>
+        {f.source ? <p class="src">Quelle: {f.source.url ? <a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.title}</a> : f.source.title}</p> : null}
       </div>
     );
   }

@@ -8,7 +8,7 @@ export interface VerbalItem {
 }
 export interface FrmcqItem {
   id: string; pkg: string; area: string; difficulty: number; question: string;
-  options: string[]; answer: number; explanation: string; source?: { title: string; url: string };
+  options: string[]; answer: number; explanation: string; source?: { title: string; url?: string };
 }
 export interface PackageArea { id: string; label: string; target: number }
 export interface Pkg {
@@ -16,6 +16,10 @@ export interface Pkg {
   frmcq: { questions: number; minutes: number; pass: number; options: number } | null;
   essay?: unknown;
   logicOnly?: boolean;
+  /** Paket ohne Logiktests (eu-LISA) */
+  noLogic?: boolean;
+  /** eu-LISA-Paket: Probeprüfung mit offenen Aufgaben, Fachtest nur als Wissens-Drill */
+  eulisa?: boolean;
 }
 
 /** Einheitliche Frage für Runner und Feedback. */

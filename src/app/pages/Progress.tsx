@@ -72,6 +72,13 @@ export function Progress() {
         })}</ul>
       )}
 
+      {events.some((e) => e.kind === 'eulisa') ? (<>
+        <h2>eu-LISA Probeprüfungen</h2>
+        <ul class="list" data-testid="eulisa-history">{events.filter((e) => e.kind === 'eulisa').reverse().map((e) => {
+          const p = e.payload;
+          return <li key={e.id}>{new Date(p.at).toLocaleDateString('de-DE')}: {p.title} · <b class={p.total >= 85 ? 'pass' : 'fail'}>{p.total} %</b> · {p.minutes} Min. · Selbstbewertung</li>;
+        })}</ul></>) : null}
+
       <h2>Fehlerliste ({errors.length})</h2>
       {errors.length === 0 ? <p class="muted">Keine offenen Fehler.</p> : (
         <>

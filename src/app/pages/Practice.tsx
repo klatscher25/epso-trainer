@@ -38,7 +38,7 @@ export function PendingSessionPage() {
 export function Practice() {
   const [pkg] = usePkg();
   const types = typesOf(pkg) as readonly QType[];
-  const [type, setType] = useState<QType>('verbal');
+  const [type, setType] = useState<QType>(types[0]);
   const [area, setArea] = useState('');
   const [count, setCount] = useState(10);
   const [timed, setTimed] = useState(false);
@@ -48,13 +48,14 @@ export function Practice() {
   const start = () => setSession({ ids: pickIds(type, pkg.id, count, type === 'frmcq' && area ? area : undefined) });
   if (results) return <Summary results={results} onAgain={() => { setResults(null); start(); }} />;
   if (session) {
-    return <PracticeSession title={TESTS[type].label} ids={session.ids} mode="practice" perQuestionSec={timed ? TESTS[type].secPerQuestion : null}
+    return <PracticeSession title={type === 'frmcq' && pkg.eulisa ? 'Wissens-Drill' : TESTS[type].label} ids={session.ids} mode="practice" perQuestionSec={timed ? TESTS[type].secPerQuestion : null}
       onDone={setResults} onExit={() => setSession(null)} />;
   }
-  const t = (x: QType) => (x === 'frmcq' ? 'Fachtest' : TESTS[x].label);
+  const t = (x: QType) => (x === 'frmcq' ? (pkg.eulisa ? 'Wissens-Drill' : 'Fachtest') : TESTS[x].label);
   return (
     <Page title="Üben">
       <h2>Art</h2>
+      {pkg.eulisa ? <p class="muted small" data-testid="drill-note">Wissens-Drill (Multiple Choice): Hintergrundwissen zu PM², Vergabe, Finanzen und eu-LISA. Multiple Choice ist für den echten Test nicht bestätigt, geübt wird das Wissen, nicht das Prüfungsformat.</p> : null}
       <div class="chips">{types.map((x) => <button key={x} class={`chip-btn ${type === x ? 'on' : ''}`} data-testid={`type-${x}`} onClick={() => setType(x)}>{t(x)}</button>)}</div>
       {type === 'frmcq' && pkg.frmcq ? (
         <label class="field">Bereich

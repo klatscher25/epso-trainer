@@ -12,6 +12,8 @@ const shot = async (page: Page, name: string, save = true) => {
 test('Home, Üben, Simulation (3 Teile), Fortschritt, Lektion', async ({ page }) => {
   await page.goto('./');
   await expect(page.getByRole('heading', { name: 'EPSO-Trainer' })).toBeVisible();
+  await expect(page.getByTestId('pkg-eulisa-pm')).toHaveAttribute('aria-pressed', 'true'); // Standardpaket
+  await page.getByTestId('pkg-ast3-daten').click();
   await expect(page.getByTestId('pkg-ast3-daten')).toHaveAttribute('aria-pressed', 'true');
   await shot(page, '01-home');
 
@@ -91,6 +93,7 @@ test('Home, Üben, Simulation (3 Teile), Fortschritt, Lektion', async ({ page })
 
 test('Logiktests als ein Teil (65 Min.) mit Abschnitten', async ({ page }) => {
   await page.goto('./');
+  await page.getByTestId('pkg-ast3-daten').click(); // Standardpaket ist eu-LISA
   await page.getByTestId('tile-sim').click();
   await page.getByTestId('one-part').check();
   await page.getByTestId('sim-logic').click();
@@ -107,6 +110,7 @@ test('Logiktests als ein Teil (65 Min.) mit Abschnitten', async ({ page }) => {
 
 test('Zwei Tagesrunden bei AST3, Routen', async ({ page }) => {
   await page.goto('./');
+  await page.getByTestId('pkg-ast3-daten').click(); // Standardpaket ist eu-LISA
   await expect(page.getByTestId('tile-daily-logic')).toBeVisible();
   await expect(page.getByTestId('tile-daily-field')).toBeVisible();
   await expect(page.getByTestId('daily-streak')).toBeVisible();
@@ -131,6 +135,7 @@ test('CAST: nur Logiktests', async ({ page }) => {
 
 test('Querformat und Dunkelmodus', async ({ page }) => {
   await page.goto('./');
+  await page.getByTestId('pkg-ast3-daten').click(); // Standardpaket ist eu-LISA
   await page.getByTestId('tile-practice').click();
   await page.getByTestId('type-abstract').click();
   await page.getByTestId('count-5').click();

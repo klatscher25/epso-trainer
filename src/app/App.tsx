@@ -8,6 +8,7 @@ import { Learn, Lesson } from './pages/Learn';
 import { Settings } from './pages/Settings';
 import { Essay } from './pages/Essay';
 import { Preview } from './pages/Preview';
+import { Eulisa } from './pages/Eulisa';
 
 export function App() {
   const { segs } = useRoute();
@@ -21,6 +22,7 @@ export function App() {
     case 'settings': return <Settings />;
     case 'preview': return <Preview id={segs[1] ?? ''} />;
     case 'essay': return <Essay />;
+    case 'eulisa': return <Eulisa />;
     default: return <Home />;
   }
 }

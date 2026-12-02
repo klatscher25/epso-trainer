@@ -38,7 +38,7 @@ export function Daily({ kind = 'logic' }: { kind?: DailyKind }) {
     );
   }
   return (
-    <PracticeSession title={kind === 'logic' ? '5 Fragen Logik' : '5 Fragen Fachtest'} ids={ids} mode="daily" perQuestionSec={null}
+    <PracticeSession title={kind === 'logic' ? '5 Fragen Logik' : pkg.eulisa ? '5 Fragen Wissens-Drill' : '5 Fragen Fachtest'} ids={ids} mode="daily" perQuestionSec={null}
       onDone={(r) => { addEvent('daily', { kind, pkg: pkg.id, at: Date.now(), correct: r.filter((x) => x.correct).length, n: r.length }); setResults(r); }}
       onExit={() => go('')} />
   );

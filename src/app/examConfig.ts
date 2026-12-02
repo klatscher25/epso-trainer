@@ -51,9 +51,9 @@ export const CAST_FG4 = {
   numAbs: { mark: 10, outOf: 20 },
 } as const;
 
-/** Reihenfolge und Standard der Pakete im Umschalter (Priorität: Logiktests > AST3 > CAST > AD8). */
-export const PACKAGE_ORDER = ['ast3-daten', 'cast-fg4', 'ad8-ki'];
-export const DEFAULT_PACKAGE = 'ast3-daten';
+/** Reihenfolge und Standard der Pakete im Umschalter (Priorität: eu-LISA-Test am 22.12.2026 > Logiktests > AST3 > CAST > AD8). */
+export const PACKAGE_ORDER = ['eulisa-pm', 'ast3-daten', 'cast-fg4', 'ad8-ki'];
+export const DEFAULT_PACKAGE = 'eulisa-pm';
 
 /** Ablauf-Varianten der Logiktests. */
 export const LOGIC_VARIANTS = {

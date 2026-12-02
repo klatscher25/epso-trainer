@@ -29,7 +29,7 @@ export function usePkg(): [Pkg, (id: string) => void] {
 }
 
 /** Welche Fragetypen bietet das Paket? */
-export const typesOf = (pkg: Pkg) => (pkg.logicOnly || !pkg.frmcq ? (['verbal', 'numerical', 'abstract'] as const) : (['verbal', 'numerical', 'abstract', 'frmcq'] as const));
+export const typesOf = (pkg: Pkg) => (pkg.noLogic ? (['frmcq'] as const) : pkg.logicOnly || !pkg.frmcq ? (['verbal', 'numerical', 'abstract'] as const) : (['verbal', 'numerical', 'abstract', 'frmcq'] as const));
 
 export function applyTheme(t: string | undefined) {
   const r = document.documentElement;

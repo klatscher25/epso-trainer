@@ -2,6 +2,83 @@
   "version": 1,
   "packages": [
     {
+      "id": "eulisa-pm",
+      "title": "eu-LISA IT Officer PM (AD5)",
+      "competition": "eu-LISA/26/TA/AD5/14.1 & 14.2",
+      "grade": "AD 5",
+      "noLogic": true,
+      "eulisa": true,
+      "frmcq": {
+        "questions": 30,
+        "minutes": 40,
+        "pass": 15,
+        "options": 4,
+        "lang": "en"
+      },
+      "areas": [
+        {
+          "id": "pm2",
+          "label": "PM² methodology: phases, roles, artefacts",
+          "target": 10
+        },
+        {
+          "id": "scheduling",
+          "label": "Scheduling: critical path, dependencies",
+          "target": 3
+        },
+        {
+          "id": "earned-value",
+          "label": "Earned Value Management: CPI, SPI, EAC",
+          "target": 10
+        },
+        {
+          "id": "risk",
+          "label": "Risk and issue management",
+          "target": 7
+        },
+        {
+          "id": "agile",
+          "label": "Agile and scaled delivery: Scrum, SAFe, MoSCoW",
+          "target": 10
+        },
+        {
+          "id": "procurement",
+          "label": "Public procurement under the Financial Regulation",
+          "target": 17
+        },
+        {
+          "id": "financial",
+          "label": "Financial management: sound financial management, segregation of duties",
+          "target": 7
+        },
+        {
+          "id": "eulisa-systems",
+          "label": "eu-LISA systems and mandate: SIS, VIS, Eurodac, EES, ETIAS, interoperability",
+          "target": 20
+        },
+        {
+          "id": "itsm",
+          "label": "IT service management (ITIL)",
+          "target": 3
+        },
+        {
+          "id": "architecture",
+          "label": "Architecture and operations: deployment, RPO/RTO",
+          "target": 7
+        },
+        {
+          "id": "data-protection",
+          "label": "Data protection for EU institutions (EUDPR)",
+          "target": 3
+        },
+        {
+          "id": "stakeholder",
+          "label": "Stakeholder management and governance",
+          "target": 3
+        }
+      ]
+    },
+    {
       "id": "ad8-ki",
       "title": "AD8 Künstliche Intelligenz",
       "competition": "EPSO/AD/430/26 – Fachgebiet Künstliche Intelligenz",

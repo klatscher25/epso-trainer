@@ -1,0 +1,556 @@
+[
+  {
+    "id": "eulisa-0001",
+    "pkg": "eulisa-pm",
+    "area": "pm2",
+    "difficulty": 2,
+    "question": "Which are the four phases of the PM² methodology?",
+    "options": [
+      "Concept, Design, Build, Run",
+      "Starting, Directing, Delivering, Closing",
+      "Plan, Do, Check, Act",
+      "Initiating, Planning, Executing, Closing"
+    ],
+    "answer": 3,
+    "explanation": "PM² hat vier Phasen; Monitor & Control läuft über das ganze Projekt.",
+    "source": {
+      "title": "PM² Project Management Methodology Guide (European Commission)"
+    }
+  },
+  {
+    "id": "eulisa-0002",
+    "pkg": "eulisa-pm",
+    "area": "pm2",
+    "difficulty": 2,
+    "question": "In PM², who is accountable for the project's success on the business side?",
+    "options": [
+      "Project Owner",
+      "Project Manager",
+      "Project Support Office",
+      "Solution Provider"
+    ],
+    "answer": 0,
+    "explanation": "Der Project Owner vertritt die Business-Seite und verantwortet Ziele und Nutzen.",
+    "source": {
+      "title": "PM² Project Management Methodology Guide (European Commission)"
+    }
+  },
+  {
+    "id": "eulisa-0003",
+    "pkg": "eulisa-pm",
+    "area": "pm2",
+    "difficulty": 2,
+    "question": "Which PM² artefact defines the project scope, high-level requirements, budget and milestones and is approved at the end of Initiating?",
+    "options": [
+      "Business Case",
+      "Project Work Plan",
+      "Project Handbook",
+      "Project Charter"
+    ],
+    "answer": 3,
+    "explanation": "Business Case = Begründung; Charter = Scope/Rahmen; Handbook und Work Plan entstehen in Planning.",
+    "source": {
+      "title": "PM² Project Management Methodology Guide (European Commission)"
+    }
+  },
+  {
+    "id": "eulisa-0004",
+    "pkg": "eulisa-pm",
+    "area": "scheduling",
+    "difficulty": 2,
+    "question": "The critical path of a project is:",
+    "options": [
+      "The longest sequence of dependent activities, determining the shortest possible project duration",
+      "The path with the highest risks",
+      "The sequence of activities with the highest cost",
+      "The path with the most resources"
+    ],
+    "answer": 0,
+    "explanation": "Aktivitäten auf dem kritischen Pfad haben null Puffer.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0005",
+    "pkg": "eulisa-pm",
+    "area": "earned-value",
+    "difficulty": 2,
+    "question": "EV = 400k, AC = 500k. What is the CPI and what does it mean?",
+    "options": [
+      "1.25 – under budget",
+      "1.25 – ahead of schedule",
+      "0.80 – behind schedule",
+      "0.80 – over budget"
+    ],
+    "answer": 3,
+    "explanation": "CPI = EV/AC = 0,8 → für jeden ausgegebenen Euro nur 0,80 € Wert.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0006",
+    "pkg": "eulisa-pm",
+    "area": "earned-value",
+    "difficulty": 2,
+    "question": "EV = 400k, PV = 450k. The SPI is:",
+    "options": [
+      "0.89, over budget",
+      "-50k, behind schedule",
+      "1.13, ahead of schedule",
+      "0.89, behind schedule"
+    ],
+    "answer": 3,
+    "explanation": "SPI = EV/PV ≈ 0,89.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0007",
+    "pkg": "eulisa-pm",
+    "area": "earned-value",
+    "difficulty": 2,
+    "question": "BAC = 2.0 M, CPI = 0.8 and remains stable. What is the EAC?",
+    "options": [
+      "2.0 M",
+      "2.5 M",
+      "1.6 M",
+      "2.8 M"
+    ],
+    "answer": 1,
+    "explanation": "EAC = BAC/CPI = 2,0/0,8 = 2,5 Mio.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0008",
+    "pkg": "eulisa-pm",
+    "area": "risk",
+    "difficulty": 2,
+    "question": "Including a liquidated-damages clause in a contract to shift the financial impact of a delay to the supplier is which risk response?",
+    "options": [
+      "Avoid",
+      "Mitigate",
+      "Transfer",
+      "Accept"
+    ],
+    "answer": 2,
+    "explanation": "Übertragung der (finanziellen) Folgen auf Dritte.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0009",
+    "pkg": "eulisa-pm",
+    "area": "risk",
+    "difficulty": 2,
+    "question": "What is the difference between a risk and an issue?",
+    "options": [
+      "Risks concern budget, issues concern scope",
+      "There is none",
+      "A risk is an uncertain future event; an issue has already occurred",
+      "An issue is always more severe than a risk"
+    ],
+    "answer": 2,
+    "explanation": "Eingetretenes Risiko wird zum Issue.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0010",
+    "pkg": "eulisa-pm",
+    "area": "agile",
+    "difficulty": 2,
+    "question": "In Scrum, who is responsible for maximising the value of the product and managing the Product Backlog?",
+    "options": [
+      "Scrum Master",
+      "Project Manager",
+      "Development Team",
+      "Product Owner"
+    ],
+    "answer": 3,
+    "explanation": "Product Owner verantwortet Backlog und Priorisierung.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0011",
+    "pkg": "eulisa-pm",
+    "area": "agile",
+    "difficulty": 2,
+    "question": "In SAFe, PI Planning is:",
+    "options": [
+      "A yearly budget meeting",
+      "A cadence-based, face-to-face event aligning all teams of an Agile Release Train to a shared mission for the next Program Increment",
+      "The daily stand-up of the release train engineer",
+      "A retrospective at the end of a sprint"
+    ],
+    "answer": 1,
+    "explanation": "PI typischerweise 8–12 Wochen.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0012",
+    "pkg": "eulisa-pm",
+    "area": "agile",
+    "difficulty": 2,
+    "question": "Which practice best limits scope risk when the go-live date is fixed by law?",
+    "options": [
+      "Skip testing to save time",
+      "Add more people late in the project",
+      "Freeze communication with stakeholders",
+      "Prioritise requirements (e.g., MoSCoW) and protect the must-haves"
+    ],
+    "answer": 3,
+    "explanation": "Zeit fix → Scope flexibel priorisieren.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0013",
+    "pkg": "eulisa-pm",
+    "area": "procurement",
+    "difficulty": 2,
+    "question": "Under the EU Financial Regulation, in which order are tenders assessed?",
+    "options": [
+      "Selection, award, exclusion",
+      "Exclusion, selection, award",
+      "Price first, then quality",
+      "Award, selection, exclusion"
+    ],
+    "answer": 1,
+    "explanation": "Erst Ausschluss, dann Eignung (Bieter), dann Zuschlag (Angebot).",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0014",
+    "pkg": "eulisa-pm",
+    "area": "procurement",
+    "difficulty": 2,
+    "question": "The tenderer's previous experience in similar contracts is normally assessed as:",
+    "options": [
+      "A contract performance clause",
+      "A selection criterion",
+      "An exclusion criterion",
+      "An award criterion"
+    ],
+    "answer": 1,
+    "explanation": "Erfahrung/Kapazität des Bieters = Eignung (technisch-berufliche Leistungsfähigkeit).",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0015",
+    "pkg": "eulisa-pm",
+    "area": "procurement",
+    "difficulty": 2,
+    "question": "As a rule, what is the maximum duration of a framework contract under the EU Financial Regulation?",
+    "options": [
+      "No limit",
+      "2 years",
+      "6 years",
+      "4 years"
+    ],
+    "answer": 3,
+    "explanation": "Max. 4 Jahre, Ausnahmen nur begründet.",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0016",
+    "pkg": "eulisa-pm",
+    "area": "procurement",
+    "difficulty": 2,
+    "question": "Splitting a contract into several smaller contracts in order to stay below the procurement thresholds is:",
+    "options": [
+      "Allowed if the authorising officer agrees",
+      "Good practice for SMEs",
+      "Prohibited",
+      "Allowed for IT services only"
+    ],
+    "answer": 2,
+    "explanation": "Verbot der künstlichen Aufteilung. Lose sind erlaubt, wenn der Gesamtwert für das Verfahren zählt.",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0017",
+    "pkg": "eulisa-pm",
+    "area": "procurement",
+    "difficulty": 2,
+    "question": "What is the purpose of the standstill period before signing a contract?",
+    "options": [
+      "To allow unsuccessful tenderers to challenge the award decision",
+      "To check the budget",
+      "To translate the contract",
+      "To renegotiate prices with the winner"
+    ],
+    "answer": 0,
+    "explanation": "Rechtsschutz der unterlegenen Bieter vor Vertragsunterzeichnung.",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0018",
+    "pkg": "eulisa-pm",
+    "area": "financial",
+    "difficulty": 2,
+    "question": "The principle of sound financial management in the EU budget is defined by:",
+    "options": [
+      "Economy, efficiency, effectiveness",
+      "Unity, universality, annuality",
+      "Specification, balance, unit of account",
+      "Transparency, equality, competition"
+    ],
+    "answer": 0,
+    "explanation": "Die '3 E' (Art. 33 FR).",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0019",
+    "pkg": "eulisa-pm",
+    "area": "financial",
+    "difficulty": 2,
+    "question": "Which two financial actors must be kept separate (segregation of duties)?",
+    "options": [
+      "Contractor and subcontractor",
+      "Authorising officer and accounting officer",
+      "Head of Unit and Executive Director",
+      "Project Manager and Project Owner"
+    ],
+    "answer": 1,
+    "explanation": "Anweisungsbefugter und Rechnungsführer sind unvereinbare Funktionen.",
+    "source": {
+      "title": "Regulation (EU, Euratom) 2024/2509 (Financial Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj"
+    }
+  },
+  {
+    "id": "eulisa-0020",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "Which system is NOT managed by eu-LISA?",
+    "options": [
+      "Eurodac",
+      "VIS",
+      "Europol Information System (EIS)",
+      "SIS"
+    ],
+    "answer": 2,
+    "explanation": "EIS betreibt Europol selbst.",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0021",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "The Entry/Exit System (EES) primarily:",
+    "options": [
+      "Registers entries, exits and refusals of entry of non-EU nationals for short stays, replacing passport stamping",
+      "Issues visas",
+      "Stores criminal records of EU citizens",
+      "Collects asylum applications"
+    ],
+    "answer": 0,
+    "explanation": "Progressiver Start 12.10.2025, voll in Betrieb seit 10.04.2026.",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0022",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "ETIAS is:",
+    "options": [
+      "A travel authorisation for visa-exempt non-EU nationals",
+      "The asylum fingerprint database",
+      "A database of stolen vehicles",
+      "A criminal records exchange for EU citizens"
+    ],
+    "answer": 0,
+    "explanation": "Vorab-Reisegenehmigung; Starttermin offiziell noch nicht festgelegt (Stand 2026).",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0023",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "Which components belong to the interoperability architecture?",
+    "options": [
+      "SIS, VIS, EES, ETIAS",
+      "ESP, sBMS, CIR, MID, CRRS",
+      "CMDB, ITSM, CAB",
+      "e-CODEX, Prüm, PNR"
+    ],
+    "answer": 1,
+    "explanation": "European Search Portal, shared Biometric Matching Service, Common Identity Repository, Multiple-Identity Detector, Central Repository for Reporting and Statistics.",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0024",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "ECRIS-TCN allows Member States to:",
+    "options": [
+      "Check visa applications",
+      "Exchange passenger name records",
+      "Share asylum decisions",
+      "Identify which Member States hold conviction information on third-country nationals and stateless persons"
+    ],
+    "answer": 3,
+    "explanation": "Hit/no-hit-System, Austausch der Inhalte dann über ECRIS.",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0025",
+    "pkg": "eulisa-pm",
+    "area": "eulisa-systems",
+    "difficulty": 2,
+    "question": "Where are eu-LISA's headquarters, operational centre and business continuity site?",
+    "options": [
+      "Strasbourg, Tallinn, Warsaw",
+      "Brussels, Luxembourg, Strasbourg",
+      "Tallinn, Strasbourg, Sankt Johann im Pongau",
+      "Tallinn, Brussels, Vienna"
+    ],
+    "answer": 2,
+    "explanation": "Sitz Tallinn, Betrieb Straßburg, Backup-Standort in Österreich.",
+    "source": {
+      "title": "eu-LISA, Systems and mandate",
+      "url": "https://www.eulisa.europa.eu/"
+    }
+  },
+  {
+    "id": "eulisa-0026",
+    "pkg": "eulisa-pm",
+    "area": "itsm",
+    "difficulty": 2,
+    "question": "Which ITIL practice assesses, authorises and schedules changes to minimise risk to live services?",
+    "options": [
+      "Problem management",
+      "Service desk",
+      "Change enablement",
+      "Incident management"
+    ],
+    "answer": 2,
+    "explanation": "Früher Change Management, oft mit Change Advisory Board.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0027",
+    "pkg": "eulisa-pm",
+    "area": "architecture",
+    "difficulty": 2,
+    "question": "Which deployment strategy allows switching traffic between two identical production environments to minimise downtime?",
+    "options": [
+      "Manual hotfix",
+      "Big bang",
+      "Waterfall release",
+      "Blue-green deployment"
+    ],
+    "answer": 3,
+    "explanation": "Zwei Umgebungen, Umschalten und schnelles Rollback.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0028",
+    "pkg": "eulisa-pm",
+    "area": "architecture",
+    "difficulty": 2,
+    "question": "RPO in disaster recovery means:",
+    "options": [
+      "Required performance objective",
+      "Maximum acceptable data loss measured in time",
+      "Recovery procurement order",
+      "Maximum acceptable downtime"
+    ],
+    "answer": 1,
+    "explanation": "RTO = Ausfallzeit, RPO = Datenverlust.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  },
+  {
+    "id": "eulisa-0029",
+    "pkg": "eulisa-pm",
+    "area": "data-protection",
+    "difficulty": 2,
+    "question": "Which regulation governs personal data processing by EU institutions and agencies such as eu-LISA?",
+    "options": [
+      "AI Act (EU) 2024/1689",
+      "Directive (EU) 2016/680",
+      "Regulation (EU) 2018/1725",
+      "GDPR (EU) 2016/679"
+    ],
+    "answer": 2,
+    "explanation": "2018/1725 für EU-Institutionen, Aufsicht durch den EDPS.",
+    "source": {
+      "title": "Regulation (EU) 2018/1725 (EUDPR)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1725/oj"
+    }
+  },
+  {
+    "id": "eulisa-0030",
+    "pkg": "eulisa-pm",
+    "area": "stakeholder",
+    "difficulty": 2,
+    "question": "A key Member State representative repeatedly escalates outside the agreed governance. Best first step?",
+    "options": [
+      "Change the project plan to satisfy them",
+      "Meet the person bilaterally, understand concerns, then bring the topic into the agreed governance forum",
+      "Ignore the escalations",
+      "Complain to their ministry"
+    ],
+    "answer": 1,
+    "explanation": "Zuhören, dann Governance stärken.",
+    "source": {
+      "title": "Lehrbuchwissen (Hintergrund)"
+    }
+  }
+]
